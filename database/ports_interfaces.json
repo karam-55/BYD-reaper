@@ -1,0 +1,183 @@
+{
+  "byd_vehicle_ports": {
+    "external_ports": {
+      "obd2_port": {
+        "location": "Under dashboard, driver's side",
+        "standard": "OBD-II (16-pin)",
+        "purpose": "Standard vehicle diagnostics",
+        "access_methods": ["OBD2 scanner", "BYD VDS2100", "Bluetooth OBD2"],
+        "protocols": ["CAN bus", "ISO 15765", "J1939"],
+        "data_available": [
+          "Engine/Motor status",
+          "Battery status",
+          "Error codes (DTC)",
+          "Real-time data",
+          "Emission data"
+        ],
+        "limitations": [
+          "Limited access to proprietary systems",
+          "May not access all BYD-specific modules",
+          "Security restrictions on some functions"
+        ]
+      },
+      "usb_ports": {
+        "center_console": {
+          "location": "Center console / under infotainment screen",
+          "purpose": "Media playback, phone connectivity, ADB access",
+          "adb_access": "Possible on some models",
+          "data_transfer": "APK installation, file transfer"
+        },
+        "dashboard_usb": {
+          "location": "Dashboard area",
+          "purpose": "Phone charging, media",
+          "adb_access": "Limited"
+        }
+      },
+      "sd_card_slot": {
+        "location": "Glove compartment or center console",
+        "purpose": "Navigation updates, media storage",
+        "sideloading": "APK installation possible on some models"
+      }
+    },
+    "internal_ports": {
+      "can_bus": {
+        "architecture": "CAN bus network",
+        "speed": "500 kbps (typical)",
+        "protocols": ["CAN 2.0", "CAN FD"],
+        "access_points": [
+          "OBD2 port",
+          "Behind infotainment unit",
+          "Behind instrument cluster",
+          "ECU connectors"
+        ],
+        "modules_connected": [
+          "Battery Management System (BMS)",
+          "Motor Controller",
+          "Brake System (ABS/ESP)",
+          "Airbag System",
+          "Body Control Module (BCM)",
+          "Infotainment System",
+          "Instrument Cluster"
+        ],
+        "security": [
+          "Proprietary protocols",
+          "Encrypted communications",
+          "Authentication required"
+        ]
+      },
+    "lin_bus": {
+        "purpose": "Low-speed communications",
+        "modules": ["Window controls", "Mirror controls", "Seat controls"],
+        "access": "Limited diagnostic access"
+      }
+    },
+    "network_ports": {
+      "wifi": {
+        "default_ip": "192.168.10.10",
+        "network": "192.168.10.x",
+        "purpose": ["ADB connection", "Infotainment updates", "Mobile app"],
+        "security": "WPA2 typically",
+        "adb_port": "5555"
+      },
+      "bluetooth": {
+        "profiles": ["Phone connectivity", "Audio streaming", "Key fob"],
+        "purpose": ["Hands-free calling", "Audio", "Vehicle control"],
+        "security": "Pairing required"
+      },
+      "carplay": {
+        "port": "7000",
+        "access": "Root access available on some models",
+        "purpose": "iPhone integration",
+        "security": "Authentication required"
+      }
+    },
+    "hidden_access_points": {
+      "infotainment_unit": {
+        "behind_screen": {
+          "access": "Direct PCB access",
+          "ports": ["USB debug port", "Serial console", "JTAG"],
+          "difficulty": "Requires disassembly",
+          "risk": "May void warranty"
+        }
+      },
+      "ecu_modules": {
+        "bms_access": {
+          "location": "Under rear seat or trunk",
+          "connectors": "Proprietary BYD connectors",
+          "access": "Requires specialized tools"
+        },
+        "motor_controller": {
+          "location": "Engine compartment",
+          "access": "High voltage area - dangerous"
+        }
+      }
+    },
+    "service_ports": {
+      "diagnostic_connector": {
+        "location": "Engine compartment (some models)",
+        "purpose": "Factory diagnostics",
+        "access": "BYD dealer tools only"
+      },
+      "programming_port": {
+        "purpose": "ECU programming",
+        "access": "BYD VDS2100 or equivalent",
+        "security": "Authentication required"
+      }
+    }
+  },
+  "access_methods": {
+    "software": {
+      "official": {
+        "tool": "BYD VDS2100",
+        "capabilities": [
+          "Full system diagnostics",
+          "ECU programming",
+          "Key programming",
+          "Transport mode disable",
+          "Configuration changes"
+        ],
+        "cost": "$2000-3000",
+        "availability": "BYD dealers and authorized workshops"
+      },
+      "third_party": {
+        "obd2_scanners": ["Torque Pro", "FORScan", "Launch"],
+        "limitations": "Limited BYD-specific functions",
+        "can_bus_tools": ["CANalyzer", "Vehicle Spy"]
+      }
+    },
+    "hardware": {
+      "can_interfaces": [
+        "USB-CAN adapters",
+        "Bluetooth CAN adapters",
+        "Professional CAN analyzers"
+      ],
+      "jtag": {
+        "purpose": "Low-level debugging",
+        "difficulty": "Advanced",
+        "risk": "High"
+      }
+    }
+  },
+  "security_layers": {
+    "level_1": {
+      "name": "Basic Access",
+      "protection": "Standard OBD2 protocols",
+      "bypass": "OBD2 scanner"
+    },
+    "level_2": {
+      "name": "Proprietary Systems",
+      "protection": "BYD-specific protocols",
+      "bypass": "BYD VDS2100 or reverse engineering"
+    },
+    "level_3": {
+      "name": "Security Functions",
+      "protection": "Encryption and authentication",
+      "bypass": "Security vulnerabilities or dealer tools"
+    },
+    "level_4": {
+      "name": "Critical Systems",
+      "protection": "Hardware security modules",
+      "bypass": "Extremely difficult or impossible"
+    }
+  }
+}

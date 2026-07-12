@@ -1,0 +1,1645 @@
+abc_action_bar_home_description = Navigate home
+abc_action_bar_up_description = Navigate up
+abc_action_menu_overflow_description = More options
+abc_action_mode_done = Done
+abc_activity_chooser_view_see_all = See all
+abc_activitychooserview_choose_application = Choose an app
+abc_capital_off = OFF
+abc_capital_on = ON
+abc_menu_alt_shortcut_label = Alt+
+abc_menu_ctrl_shortcut_label = Ctrl+
+abc_menu_delete_shortcut_label = delete
+abc_menu_enter_shortcut_label = enter
+abc_menu_function_shortcut_label = Function+
+abc_menu_meta_shortcut_label = Meta+
+abc_menu_shift_shortcut_label = Shift+
+abc_menu_space_shortcut_label = space
+abc_menu_sym_shortcut_label = Sym+
+abc_prepend_shortcut_label = Menu+
+abc_search_hint = Search…
+abc_searchview_description_clear = Clear query
+abc_searchview_description_query = Search query
+abc_searchview_description_search = Search
+abc_searchview_description_submit = Submit query
+abc_searchview_description_voice = Voice search
+abc_shareactionprovider_share_with = Share with
+abc_shareactionprovider_share_with_application = Share with %s
+abc_toolbar_collapse_description = Collapse
+app_menu_title_dilink = DiLink
+app_menu_title_dipilot = DiPilot
+app_menu_title_energy = Energy management
+app_menu_title_new_energy = New energy
+app_menu_title_vehicle_health = Service
+app_menu_title_vehicle_settings = Vehicle settings
+app_name = Settings
+app_unit = Unit
+appbar_scrolling_view_behavior = com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior
+ble_key_connect_fail = Opening failed. Please make sure Bluetooth is enabled and the phone is in the car
+ble_key_not_in_car_fail = Opening failed, during the opening process, please ensure that the mobile phone is in the car
+ble_key_pairing_message = Please keep the mobile phone in the car while the key is open
+bottom_sheet_behavior = com.google.android.material.bottomsheet.BottomSheetBehavior
+character_counter_content_description = Characters entered %1$d of %2$d
+character_counter_overflowed_content_description = Character limit exceeded %1$d of %2$d
+character_counter_pattern = %1$d/%2$d
+chip_text = Chip text
+clear_text_end_icon_content_description = Clear text
+common_app_name = common
+common_cancel = Cancel
+common_close = Close
+common_confirm_try_again = Confirm&amp;try again
+common_dialog_cancel = Cancel
+common_dialog_confirm = Confirm
+common_eq_font_style = NotoSansHans-Regular
+common_font_style = plagiata
+common_level = level
+common_ok = Confirm
+common_understand = Got it
+dialog_cancel = Cancel
+dialog_confirm = Confirm
+dilink_akramys_settings = Arkamys 3D Sound Mode
+dilink_akramys_settings_third_item_title = Professional acoustic technology that derived from of french audio enhancement brand ARKAMYS, offers passengers an immersive experience of rich sound effect in car cabins.
+dilink_application = Apps
+dilink_audio_arkamys_3d_motion = Dynamic
+dilink_audio_arkamys_3d_nature = Natural
+dilink_audio_arkamys_3d_off = OFF
+dilink_audio_arkamys_soundstage = virtual subwoofer
+dilink_audio_dirac = Dirac
+dilink_audio_dirac_mode = Dirac Live
+dilink_audio_dirac_performance = Dirac Performance
+dilink_audio_dirac_performance_clarity = Clarity
+dilink_audio_dirac_performance_clarity_mode = Using the technology of Nordic Dirac Live , provides the music with the rich detail and transparent natural vocals with the Clarity mode.
+dilink_audio_dirac_performance_dynamic = Dynamic
+dilink_audio_dirac_performance_dynamic_mode = Using the technology of Nordic Dirac Live , gives the experience with balanced clarity of vocals and the tighter bass likewith dancing in the music with the Dynamic mode.
+dilink_audio_dirac_performance_off = OFF
+dilink_audio_dirac_performance_off_mode = "Now choose Dirac Performance's Dynamic or Nicam mode, and immediately let everyone in your car enjoy a high-fidelity music experience!"
+dilink_audio_diraclive_mode_hifi = HiFi Room
+dilink_audio_diraclive_mode_hifi_third_item_title = The Scandinavian Dirac Live technology provides all occupants with prime acoustics and music hall live experience in the Hi-Fi room mode.
+dilink_audio_diraclive_mode_livestage = Live Stage
+dilink_audio_diraclive_mode_livestage_third_item_title = Using the technology of Nordic Dirac Live , makes the car like a stage and give a wonderful journey with the Living stage mode.
+dilink_audio_diraclive_mode_off = OFF
+dilink_audio_diraclive_mode_off_third_item_title = "Now choose Dirac Live's HiFi Room or Stage Live mode, and immediately let everyone in your car enjoy the golden listening experience at the concert hall level."
+dilink_audio_equilizer = Equalizer
+dilink_audio_loudness = Loudness
+dilink_audio_seekbar_name_16KHZ = 16KHZ
+dilink_audio_seekbar_name_1KHZ = 1KHZ
+dilink_audio_seekbar_name_500HZ = 500HZ
+dilink_audio_seekbar_name_5KHZ = 5KHZ
+dilink_audio_seekbar_name_80HZ = 80HZ
+dilink_audio_settings = Sound
+dilink_audio_sound_field_setting = Sound field settings
+dilink_auto_time = GPS time
+dilink_auxiliary_function = Accessibility
+dilink_cancel_appointment = Cancel
+dilink_check = Check
+dilink_cloud_control_open = OK
+dilink_color_change = Switch
+dilink_confirm_restore_defaults = Are you sure to restore all settings from the current list to the default values?
+dilink_default_input_method = Default input method
+dilink_dirac_settings_third_item_title = Dirac live, a cutting-edge acoustic technology comes from the Nordic, enables every BYD driver and passenger to access to the music hall level listening experience.
+dilink_disable_automatic_start = Automatically start disabled
+dilink_display_auto = Auto
+dilink_display_body_color = Color of Carbody
+dilink_display_boot_warning_hint = Start notification
+dilink_display_brightness_adjustment_percent = 50%
+dilink_display_car_or_meter_Dimming = Instrument brightness adjustment
+dilink_display_car_or_meter_dimmin_percent = 40%
+dilink_display_clock_one = CLK1
+dilink_display_clock_three = CLK3
+dilink_display_clock_two = CLK2
+dilink_display_close_screen = Screen Off
+dilink_display_deep_color = Dark
+dilink_display_light_color = Light
+dilink_display_meter_navigation = 仪表导航
+dilink_display_multimedia_brightness_adjustment = Lightness adjustment
+dilink_display_multimedia_screensaver = Multimedia screensaver
+dilink_display_route_navigation_information = 同步显示中控屏路线导航信息
+dilink_display_shade_mode = Theme mode
+dilink_dyn_audio_sound_characteristic_reset_tips = This operation will restore the Dynaudio Sound Feature setting to its default value. Are you sure you want to continue?
+dilink_dyn_audio_sound_field_reset_tips = This operation will restore the Dynaudio Sound Field Focus setting to its default value. Are you sure you want to continue?
+dilink_dynaudio_sound_characteristic_bass_name = Bass
+dilink_dynaudio_sound_characteristic_custom = Customize
+dilink_dynaudio_sound_characteristic_default_value = 0
+dilink_dynaudio_sound_characteristic_dynamic = Dynamic
+dilink_dynaudio_sound_characteristic_max = +9db
+dilink_dynaudio_sound_characteristic_midrange_name = Midrange
+dilink_dynaudio_sound_characteristic_min = -9db
+dilink_dynaudio_sound_characteristic_originalsound = Original
+dilink_dynaudio_sound_characteristic_soft = Soft
+dilink_dynaudio_sound_characteristic_speech = Speech
+dilink_dynaudio_sound_characteristic_subwoofer_name = Heavy bass
+dilink_dynaudio_sound_characteristic_treble_name = Treble
+dilink_dynaudio_sound_characteristics = Dynaudio Sound Features
+dilink_dynaudio_soundf_characteristic_title = Dynaudio Sound Features
+dilink_dynaudio_soundfield_focus_backrow = Back seat
+dilink_dynaudio_soundfield_focus_co_pilot = Co-pilot
+dilink_dynaudio_soundfield_focus_custom = Customize
+dilink_dynaudio_soundfield_focus_maindriving = Main driver
+dilink_dynaudio_soundfield_focus_setting = Dynaudio Sound Field Focus
+dilink_dynaudio_soundfield_focus_surround = Surround
+dilink_dynaudio_soundfield_focus_title = Dynaudio Sound Field Focus
+dilink_dynaudio_soundfield_focus_wholecar = Whole car
+dilink_dynaudio_volume_adjusted_according_to_the_speed = Adjust the volume with speed
+dilink_dynaudio_volume_adjusted_speed_info = The volume is adjusted with the speed, using the masking effect combined with Dynaudio’s unique advanced algorithm to effectively mask the road noise、tire noise、wind noise、engine and other environmental noises, which can bring you a quiet environment at any time and enjoy the ultimate music.
+dilink_eq_classical = Classic
+dilink_eq_country = Country
+dilink_eq_custom = Default
+dilink_eq_dance = Dance
+dilink_eq_electronic = Electronic
+dilink_eq_jazz = Jazz
+dilink_eq_oldies = Retro
+dilink_eq_opera = Opera
+dilink_eq_pop = Pop
+dilink_eq_reset = Reset
+dilink_eq_reset_tips = This will restore all settings of equalizer to the default values. Are you sure to continue?
+dilink_eq_rock = Rock
+dilink_factory_reset = Reset to factory default
+dilink_factory_reset_tips = Factory default?
+dilink_factory_reset_title = Reset to factory default.
+dilink_hello_blank_fragment = Hello dilink blank fragment
+dilink_interior_camera = Interior camera
+dilink_interior_camera_tips = After %1$s-%2$s-%3$s, all applications and services will not be able to use in-car camera.
+dilink_interior_camera_tips_close = All applications and services will not be able to use microphone.
+dilink_interior_camera_tips_onetime = All applications and services will not be able to use in-car camera next time.
+dilink_language = Language
+dilink_language_english = English
+dilink_language_simplified_chinese = Simplified Chinese
+dilink_link_bluetooth = Bluetooth
+dilink_link_closed = Closed
+dilink_link_connected = Connected
+dilink_link_moblie_network = Cellular Data
+dilink_link_moblie_network_tip = Your paid data is disconnected. Free data value-added service is normal.
+dilink_link_open = Open
+dilink_link_per_hotspot = Personal hotspot
+dilink_link_wifi_settings = Wi-Fi
+dilink_location = Location
+dilink_location_tips = After %1$s-%2$s-%3$s, all applications and services will not be able to use location services.
+dilink_location_tips_close = All applications and services will not be able to use location services.
+dilink_location_tips_onetime = All applications and services will not be able to use location services next time.
+dilink_media_details = Details
+dilink_microphone = Microphone
+dilink_microphone_tips = After %1$s-%2$s-%3$s, all applications and services will not be able to use microphone.
+dilink_microphone_tips_close = All applications and services will not be able to use microphone.
+dilink_microphone_tips_onetime = All applications and services will not be able to use microphone next time.
+dilink_nfc_key = NFC key
+dilink_nfc_view = View
+dilink_notifications = Notifications
+dilink_only_account_number_modify_tips = "Only the car's owner has the right to modify this setting."
+dilink_open_source_software_declaration = Declaration of Open Source Software
+dilink_permission = Permission
+dilink_please_login_account_number = "Please login the owner's account first."
+dilink_privacy_deadtime_12 = 12 mths
+dilink_privacy_deadtime_6 = 6 mths
+dilink_privacy_deadtime_close = Close
+dilink_privacy_deadtime_single = Single
+dilink_privacy_dialog_camera_content = All applications and services that access in-car camera will be available
+dilink_privacy_dialog_camera_title = Do You Want to Enable In-car Camera?
+dilink_privacy_dialog_cancel = Cancel (%1$ds)
+dilink_privacy_dialog_comfirm = Go to Turn On
+dilink_privacy_dialog_location_content = All applications and services accessing location services will be available for use
+dilink_privacy_dialog_location_title = Do You Want to Enable Location Service?
+dilink_privacy_dialog_microphone_content = All applications and services that access microphone will be available
+dilink_privacy_dialog_microphone_title = Do You Want to Enable Microphone?
+dilink_privacy_location_disable_tip = Please deactivate location service when the vehicle is in the P position in order to ensure your driving safety
+dilink_privacy_management_title = Privacy management
+dilink_privacy_policy = Privacy policy
+dilink_recover = Reset
+dilink_remote_location = Remote location
+dilink_remote_location_dialog_message = When the location service is enabled. Switch on remote location, the vehicle position can be viewed on the mobile APP.
+dilink_remote_monitor = Remote monitor
+dilink_reset = Reset
+dilink_reset_all_settings = Reset all settings to factory default
+dilink_reset_all_settings_loading = Setting…
+dilink_reset_dilink_title = DiLink
+dilink_reset_dipilot_title = DiPilot
+dilink_reset_energy_management_title = Energy management
+dilink_reset_new_energy_title = New energy
+dilink_reset_vehicle_health_title = Service
+dilink_reset_vehicle_settings_title = Vehicle settings
+dilink_security = Security
+dilink_sound_field_reset_tips = This will restore all settings of sound field to the default values. Are you sure to continue?
+dilink_statement = Statement
+dilink_storage = Save
+dilink_tablayout_title_app = Application management
+dilink_tablayout_title_child_mode = Child Mode
+dilink_tablayout_title_cloud_control = Cloud Control
+dilink_tablayout_title_display = Display
+dilink_tablayout_title_link = Connection
+dilink_tablayout_title_more = More
+dilink_tablayout_title_sound = Audio
+dilink_tablayout_title_version = Version management
+dilink_time = Time
+dilink_time_format = Time format
+dilink_timezone = Time zone
+dilink_tips = Tips
+dilink_unit = Unit
+dilink_upgrade = Update
+dilink_upgrade_will_begin_at = Upgrade will begin at
+dilink_user_agreement = User agreement
+dilink_vehicle_version = Vehicle version
+dipilot_advanced_driving = Advanced Driving Assistant System
+dipilot_ahead_traffic_crossing_warning_message = "Front Cross Traffic Alert (FCTA):
+FCTA is designed to alert the driver to avoid collision when the vehicle has a high risk of collision with the vehicle crossing ahead after driving forward out of the parking space or starting to accelerate to pass through the intersection. Please refer to the Manual for details
+Note:
+FCTA is an ADAS system and cannot completely replace the driver's operation. The driver needs to pay attention to road conditions at all times to drive safely"
+dipilot_ahead_traffic_crossing_warning_message_row = "Front Cross Traffic Alert is designed to remind drivers to avoid collision when they drive out of parking Spaces or accelerate through intersections and collide with another vehicle crossing its path.
+Note: 
+The front crossing traffic alert is a driving assistance system, which cannot completely replace the operation of the driver. The drivers need to pay attention to the road environment information at all times and drive safely."
+dipilot_automatic_emergency_message = Are you sure to stop AEB?（This shutdown is only valid for the current ignition cycle）
+dipilot_blind_side_detect_hint_message = "Blind side detect (BSD) system can monitor the blind area of the driver's visual field in real time. When the target vehicle enters the blind spot detection area and there is lane change or potential lane change, if the collision is detected, the driver will be reminded through early warning, which greatly reduces the probability of near collision. This helps avoid traffic accidents and dangerous lane cuts caused by blind spots. More details are found in the user manual.
+Note: 
+Blind zone monitoring system is a driving assistance system, which cannot completely replace the operation of the driver. The drivers need to pay attention to the road environment information all the time and drive safely."
+dipilot_blind_side_detect_hint_message_row = "Blind side detect (BSD) system can monitor the blind area of the driver's visual field in real time. When the target vehicle enters the blind spot detection area and there is lane change or potential lane change, if the collision is detected, the driver will be reminded through early warning, which greatly reduces the probability of near collision. This helps avoid traffic accidents and dangerous lane cuts caused by blind spots. 
+Note: 
+Blind zone monitoring system is a driving assistance system, which cannot completely replace the operation of the driver. The drivers need to pay attention to the road environment information all the time and drive safely."
+dipilot_blind_spot_detection = Blind spot detection
+dipilot_bling_spot_monitoring_message = "BSD(Blind spot detection) includes LCA (lane change assistant), RCTA (rear cross traffic alert), RCW (rear collision warning) and DOW (door open warning). A triangular warning light on the driver's side mirror lights up once a fast-approaching vehicle is detected from the blind spot.
+Attention:
+BSD is only an ancillary driving aid and is subject to restrictions,so drivers must keep the vehicle under control at all times.
+More details are found in the user manual."
+dipilot_bling_spot_monitoring_message_row = "BSD(Blind spot detection) includes LCA (lane change assistant), RCTA (rear cross traffic alert), RCW (rear collision warning) and DOW (door open warning). A triangular warning light on the driver's side mirror lights up once a fast-approaching vehicle is detected from the blind spot.
+Attention:
+BSD is only an ancillary driving aid and is subject to restrictions,so drivers must keep the vehicle under control at all times."
+dipilot_cancel = Cancel
+dipilot_close = Close
+dipilot_collision_warning_close_message = "Disable Forward Collision Warning (FCW)?
+This operation is only valid for current power-on cycle"
+dipilot_collision_warning_message = "Forward Collision Warning (FCW):
+FCW can send audible and visible warnings when a potential frontal collision risk ahead of the vehicle is detected. Please refer to the Manual for details
+Note:
+FCW is an ADAS function and cannot cope with all working conditions. The activation of this function depends on the actual road conditions. The driver must keep a safe distance from other vehicles, control the speed of the vehicle, be ready for braking or steering when necessary, and be responsible for driving safety"
+dipilot_collision_warning_message_row = "PCW (Predictive Collision Warning):
+In speeds starting from 30km/h, PCW will send audible and visual alarms if the system detects a potential risk of head-on collision ahead. 
+Attention: 
+PCW is only an ancillary driving aid and cannot respond properly to all conditions. Whether the function will be triggered depends on actual road conditions. Drivers must keep distance from other vehicles, control driving speed, be ready to brake or shift when necessary and drive in a responsible manner."
+dipilot_confirm_close_ditrainer_cancel = Cancel（%1$ds）
+dipilot_confirm_close_ditrainer_msg = Dear car owner, please confirm whether to turn off the DiTrainer coaching model?
+dipilot_confirm_close_ditrainer_title = DiTrainer coaching model
+dipilot_departure_warning = LDWS
+dipilot_disable_interactive_toast = Please disable the Highway(Urban) Navigation Pilot and try again.
+dipilot_disable_toast = Disable is not available in a journey.
+dipilot_ditrainer_blind_spot_detection = BSD
+dipilot_ditrainer_dialog_title = DiTrainer mode description
+dipilot_ditrainer_drive_pilot = ICC
+dipilot_ditrainer_intelligent_caring = Smart caring
+dipilot_ditrainer_intelligent_near_and_far_light_lamps = Intelligent High Beam Control (IHBC)
+dipilot_ditrainer_msg = "DiTrainer system evaluates the driving skills by analyzing driving behavior in real time. It configures corresponding functions for drivers according to the tested driving skills and provides customized functional services for certain scenarios. The system divides driving skills from low to high into four grades: beginner, handy, skilled, extrodinary, and self-defined for the driver's customized configuration. The system supports users to reset related functions in each grade in order to meet user customization requirements. The system will automatically save user personalized function configurations in the customization grade. Currently, the following functions are supported (if configured): lane assist system, traffic signs, blind spot monitoring, intelligent navigation, intelligent lights and intelligent care."
+dipilot_ditrainer_traffic_sign_recognition = TSR
+dipilot_drive_Alarm_mode = Reminder mode
+dipilot_drive_Blind_spot_assist = Blind Spot Assist
+dipilot_drive_Distracted_riving_Alert = Distracted Driving Alert
+dipilot_drive_Drive_Pilot = Smart Pilot
+dipilot_drive_Drive_Pilot2 = Intelligent Cruise Control (ICC)
+dipilot_drive_Drive_Pilot_dialog = "Intelligent Cruise Control (ICC) is a comfortable ADAS function that helps the driver keep the vehicle at the center of the current lane and controls the speed based on the set speed and following distance
+Note:
+ICC is applicable for dry lane with clear markings. In case of adverse weather, slippery roads, blurred markings, exit this function timely. ICC is an ADAS function, and the driver must hold the steering wheel all the time and take over when necessary"
+dipilot_drive_Drive_Pilot_dialog2 = "ICC function set up completed, when ACC is turned on, the vehicle automatically adjusts its speed to maintain a safe distance from the vehicles ahead. 
+Attention: ACC is only an ancillary driving aid and is subject to restrictions, so drivers must keep the vehicle under control at all times.
+More details are found in the user manual."
+dipilot_drive_Drive_Pilot_dialog2_new = Intelligent Cruise Control (ICC) set successfully. Adaptive Cruise Control (ACC) is enabled to keep the vehicle in the middle of the lane within full speed range. Please make sure your hands are on the steering wheel and pay attention to driving safety!
+dipilot_drive_Drive_Pilot_dialog_new = "Intelligent Cruise Control (ICC) is a comfortable ADAS function that helps the driver keep the vehicle at the center of the current lane and controls the speed based on the set speed and following distance
+Note:
+ICC is applicable for dry lane with clear markings. In case of adverse weather, slippery roads, blurred markings, exit this function timely. ICC is an ADAS function, and the driver must hold the steering wheel all the time and take over when necessary"
+dipilot_drive_Drive_Pilot_dialog_row = "Intelligent pilotage system includes traffic jam assist and integrated cruise assist. The system can control the vehicle to carry out cruise control and lane keeping in the range of 0-150km/h.
+Control the speed of the vehicle according to the speed set by the driver and the time distance of the car following workshop, and control the vehicle driving according to the lane line on the left and right sides or the track of the car in front. 
+Note:
+Intelligent pilot belongs to the driver assistance system, the driver needs to maintain the control of the vehicle."
+dipilot_drive_Intelligent_caring = Intelligent Caring
+dipilot_drive_Intelligent_near_and_far_light_lamps = Intelligent High Beam Control (IHBC)
+dipilot_drive_Intelligent_near_and_far_light_lamps_dialog = "Intelligent High Beam Control (IHBC) can help the driver to use the high beam correctly. When the light switch is turned to the AUTO position and the light outside meets the conditions, the system will automatically switch between the low beam and the high beam in accordance with the current driving environment. Please refer to the Manual for details
+Note:
+It is always the driver's responsibility to manually switch the high or low beam depending on traffic or weather conditions
+IHBC is an ADAS system, which cannot be guaranteed to be applicable to all driving situations. The driver must maintain full control of the vehicle and drive carefully"
+dipilot_drive_Intelligent_near_and_far_light_lamps_dialog_row = "High Beam Assist (HMA) helps driver use High Beam correctly. When the light switch is in AUTO mode and the light meets the conditions, the system will automatically switch between the low beam and the high beam based on the current driving environment.
+Note:
+It is always the driver's responsibility to manually switch the high or low beam depending on traffic or weather conditions.
+High beam assist is a driving assistance system, which cannot be guaranteed to be applicable to all driving situations. Drivers must maintain full control of the vehicle and drive cautiously."
+dipilot_drive_Lane_assist = Lane assistance systems (LAS)
+dipilot_drive_Lane_assist_dialog = "LSS (lane support systems) includes LDW (lane departure warning) and LKS (lane keeping system);
+In speeds starting from 60km/h, LDW is activated once the driver veers off lane unconsciously - the lane line on the meter turns red and there is a warning sound or vibration;
+In speeds starting from 60km/h, LKS assists the driver to keep the vehicle running medially, at the same time, Lane line on meter will turn yellow;
+Attention:
+drivers must always keep the vehicle under control whether or not LSS is activated. 
+More details are found in the user manual."
+dipilot_drive_Lane_assist_dialog2 = Lane keeping has been set successfully. When the vehicle speed exceeds 60km/h, the lane keeping function will automatically open. Please keep your hands on the steering wheel and pay attention to driving safety
+dipilot_drive_Lane_assist_dialog_new = "Lane Support System (LSS) includes Lane Departure Warning (LDW) and Lane Departure Prevention (LDP). LDW: When the vehicle speed exceeds a certain value, the system detects that the vehicle has unintentionally deviated from the lane; The instrument lane lines turn red, with sound or steering wheel vibration alerts; LDP: When the vehicle speed exceeds a certain value, the system provides steering assist to the driver to prevent the vehicle from deviating from its lane without the driver's awareness. When the lateral deviation speed of the vehicle is too high and the deviation prevention function cannot assist the vehicle back to its own lane in time, a deviation warning will be triggered. Please refer to the Manual for details
+Note:
+LDA is ADAS system. Regardless of whether the function is turned on, the driver must keep focused and keep the vehicle in control, and be responsible for driving safety"
+dipilot_drive_Lane_assist_dialog_row = "LSS (lane support systems) includes LDW (lane departure warning) and LKS (lane keeping system);
+In speeds starting from 60km/h, LDW is activated once the driver veers off lane unconsciously - the lane line on the meter turns red and there is a warning sound or vibration;
+In speeds starting from 60km/h, LKS assists the driver to keep the vehicle running medially, at the same time, Lane line on meter will turn yellow;
+Attention:
+drivers must always keep the vehicle under control whether or not LSS is activated."
+dipilot_drive_Lane_assist_text = Lane assist
+dipilot_drive_Long_driving_reminders = Long driving reminder
+dipilot_drive_Prevent_throttle_misstep = Prevent Throttle Misstep
+dipilot_drive_Traffic_sign_recognition = Traffic sign recognition
+dipilot_drive_Traffic_sign_recognition_dialog = "Traffic Sign Recognition includes road sign Recognition and speed limit information Recognition. The system can obtain the traffic sign information that vehicle should obey under the current road condition and speed limit of the current road. Through the front camera, the system can obtain the traffic sign information that the vehicle should obey and the speed limit information of the current road through the front camera. And speed alert based on current speed. More details are found in the user manual.
+Note:
+Traffic sign recognition is a driving assistance system, which cannot completely replace drivers behavior. Drivers need to pay attention to road traffic sign information at all times."
+dipilot_drive_Traffic_sign_recognition_dialog_row = "Traffic Sign Recognition includes road sign Recognition and speed limit information Recognition. The system can obtain the traffic sign information that vehicle should obey under the current road condition and speed limit of the current road. Through the front camera, the system can obtain the traffic sign information that the vehicle should obey and the speed limit information of the current road through the front camera. And speed alert based on current speed. 
+Note:
+Traffic sign recognition is a driving assistance system, which cannot completely replace drivers behavior. Drivers need to pay attention to road traffic sign information at all times."
+dipilot_drive_alarm_method = Alarm method
+dipilot_drive_alarm_sensitivity = Sensitivity
+dipilot_drive_backward_travel_braking = Rear Cross Traffic Brake (RCTB)
+dipilot_drive_blind_spot_monitoring = Blind spot monitoring
+dipilot_drive_distraction_monitor = Distraction monitoring
+dipilot_drive_environment_coordination_during_fatigue = Environment coordination during fatigue
+dipilot_drive_fatigue_driving_warning = Fatigue Driving Warning
+dipilot_drive_fatigue_monitor = Fatigue monitoring
+dipilot_drive_fatigue_relief = Fatigue relief
+dipilot_drive_fatigue_temperature_regulation = "Temperature adjust 
+ when fatigue"
+dipilot_drive_lane_assist_departure_dialog = "Departure alarm:
+when the speed > 60km/h, the system detects that the vehicle unconsciously deviates from the lane; Instrument lane lines turn red, accompanied by sound or steering wheel vibration alerts;
+More details are found in the user manual.
+Note:
+Lane Keep System is a driving assistance system. Whether this function is enabled or not, drivers need to pay attention, be sure to keep control of the vehicle, and be responsible for driving safety."
+dipilot_drive_lane_assist_keep_dialog = "LKS:
+In speeds starting from 60km/h, LKS assists the driver to keep the vehicle running medially, at the same time, Lane line on meter will turn yellow;
+Note:
+Lane Keep System is a driving assistance system. Whether this function is enabled or not, drivers need to pay attention, be sure to keep control of the vehicle, and be responsible for driving safety."
+dipilot_drive_monitoring = Driver Monitor System
+dipilot_drive_sensitivities = sensitivities
+dipilot_drive_traffic_light = Traffic Light Attention (TLA)
+dipilot_drive_traffic_light_dialog = "By obtaining the traffic light information of the current road via the front camera, it can inform the effective traffic light information related to the vehicle, and the user can plan and prepare in advance with this function. Please refer to the Manual for details
+Note:
+TLA is an ADAS system. No matter whether the function is used, the driver needs to keep concentrated, and pay attention to the traffic light signals all the time"
+dipilot_drive_traffic_light_dialog_row = "Traffic Light Attention function can obtain the Traffic Light information of the current road through the front looking camera, and assist the vehicle to pass the intersection with the Traffic Light when the navigation pilot function is activated. When the navigation pilot is not activated, the effective traffic light information related to the vehicle can be informed, and the user can prepare in advance according to this function. 
+Note:
+Traffic light attention is a driving assistance system, which cannot completely replace drivers behavior. Drivers need to pay attention to road traffic light information at all times."
+dipilot_driving_level_text_not = -----
+dipilot_driving_level_text_reviewing = Reviewing
+dipilot_forward_traffic_crossing_breaking_message = "Front Cross Traffic Brake (FCTB):
+FCTB is designed to request the vehicle to slow down and remind the driver to reduce the risk of collision when the vehicle has a high risk of collision with a vehicle crossing ahead after driving forward out of the parking space or starting to accelerate to pass through the intersection. Please refer to the Manual for details
+Note:
+FCTB is an ADAS system and cannot completely replace the driver's operation. The driver needs to pay attention to road conditions at all times to drive safely"
+dipilot_hello_blank_fragment = Hello dipilot blank fragment
+dipilot_highway_check_dialog = Whether to enable Highway Navigation Pilot?
+dipilot_highway_navigation = Highway Navigation Pilot
+dipilot_highway_navigation_dialog = "Highway Navigation Pilot is a comfortable advanced driving assistance function,which is applicable to some highways (HD map coverage), It can complete lane change, obstacle avoidance, speed adjustment and other operations from point A to point B according to the navigation under the effective monitoring of the driver.
+Note:
+Highway Navigation Pilot is suitable for some highways covered by HD map, and it requires clear lane lines, non-construction sections and other good road conditions. More details are found in the user manual. When enabled, the driver is still responsible for the safety of the vehicle. The driver should always be attentive and take over when necessary."
+dipilot_highway_navigation_dialog_row = "Highway Navigation Pilot is a comfortable advanced driving assistance function,which is applicable to some highways (HD map coverage), It can complete lane change, obstacle avoidance, speed adjustment and other operations from point A to point B according to the navigation under the effective monitoring of the driver.
+Note:
+Highway Navigation Pilot is suitable for some highways covered by HD map, and it requires clear lane lines, non-construction sections and other good road conditions. When enabled, the driver is still responsible for the safety of the vehicle. The driver should always be attentive and take over when necessary."
+dipilot_intelligent = Intelligent
+dipilot_intelligent_speed_limit_alert = Intelligent Speed Attention (ISA)
+dipilot_intelligent_speed_limit_control = Intelligent Speed Limit Control
+dipilot_interactive_check_dialog = Enable Intelligent Lane Change Assist (ILCA)?
+dipilot_interactive_lane = Intelligent Lane Change Assist (ILCA)
+dipilot_interactive_lane_dialog = "Intelligent Lane Change Assist (ILCA) is a comfortable ADAS function based on Intelligent Cruise Control (ICC). It assists the driver in changing lane when the system receives commands from the driver's turn signal paddles
+Note:
+ILCA is an ADAS function. The driver must observe the driving environment when changing lane and hold the steering wheel all the time, to take over the steering wheel timely before the danger occurs"
+dipilot_interactive_lane_dialog_row = "Interactive Lane Change Assist is a driving assistance function that assists drivers to Change lanes. It is a comfort function extending of the navigation pilot. When using this feature, driver must pay attention to road conditions and keep both hands on the steering wheel in order to take over the vehicle at any time. The interactive lane change assistance is mainly designed for the use of highway, which requires that the road must be equipped with a central isolation belt and clear lane marking. Interactive lane change assistance should not be used in cases of sharp bends or lane markings missing, discolored or blurred. In the speed range of 60-130km/h, the interactive lane change assistance system can provide the torque or Angle required for lane change to control the lane change when the surrounding environment allows. 
+Note:
+The interactive lane change assistance function is a driver assistance system and cannot completely replace the driver, who needs to maintain attention at all times and take over the steering wheel when necessary."
+dipilot_internship_care = Beginner mode
+dipilot_lane_keeping = LKS
+dipilot_lane_ldws = LDWS
+dipilot_lane_ldws2 = Lane Departure Warning (LDW)
+dipilot_ldws_and_lks = LDW+LKA
+dipilot_login_dialog_message = Account not logged in, please log in on cloud service or smart assist app.
+dipilot_login_dialog_message1 = Account not logged in, please log in on cloud service or smart assist app.
+dipilot_login_dialog_ok = Log in
+dipilot_login_dialog_title = Log in
+dipilot_new_blind_spot_assist_message = "Blind Spot Assist (BSA) includes 5 functions: Blind Spot Detection (BSD), Rear Cross Traffic Alert (RCTA), Rear Cross Traffic Brake (RCTB), Rear Collision Warning (RCW) and Door Open Warning (DOW). Refer to the User Manual for details
+Note:
+BSA is a driver assistance system. The driver needs to confirm the safety of changing lanes and reversing according to the actual road conditions
+BSD:
+When the system detects that there is a target in the blind spot of the adjacent lane or there is a fast-approaching target in the adjacent lane, the warning light on the exterior side mirror on the corresponding side will light up or flash to remind the driver
+DOW:
+When the vehicle is stationary and the doors are unlocked, if a moving object such as a bicycle or a car approaches the vehicle from the side or rear in the adjacent lane, the system will remind the driver to pay attention to the vehicle coming from behind through the lighting up of the warning light on the exterior side mirror, and there will be an icon prompt on the instrument cluster; if the driver tries to open the door at this time, the warning light on the exterior side mirror will flash, accompanied with audible warning
+RCW:
+When the vehicle is moving and the rear corner MMW radars detect a vehicle driving approaches quickly from behind in the lane and there is a risk of collision, the vehicle emergency warning light turns on to remind the rear vehicle driver
+RCTA:
+When the vehicle is reversing, the rear cross traffic alert system can detect other vehicles driving in the blind spot behind the vehicle through rear corner MMW radars. If the system judges that other vehicles approaching from behind may collide with the vehicle, the warning light on the exterior side mirror will flash, accompanied with audible warning, so as to remind the driver to reduce the possibility of collision
+RCTB:
+When the vehicle is reversing, the rear cross traffic brake system can detect other vehicles driving in the blind spot behind the vehicle through rear corner MMW radars. If the system judges that other vehicles approaching from behind may collide with the vehicle, the system will automatically perform emergency braking"
+dipilot_new_ergency_braking_hint_message = "Advanced Emergency Braking:
+Please confirm to disable the Advanced Emergency Braking. This action only effect the current journey."
+dipilot_new_urgent_warning_close = Close
+dipilot_new_urgent_warning_earlier = Earlier
+dipilot_new_urgent_warning_hint_message = "Forward Collision Warning:
+Please confirm to disable the Forward Collision Warning. This action only effect the current journey."
+dipilot_new_urgent_warning_later = Later
+dipilot_new_urgent_warning_message = "Disable Forward Collision Warning (FCW)?
+This operation is only valid for current power-on cycle"
+dipilot_new_urgent_warning_message_title = Forward Collision Warning
+dipilot_new_urgent_warning_moderate = Moderate
+dipilot_ok = Confirm
+dipilot_prompt = Note
+dipilot_reset = Reset
+dipilot_restore_settings_msg = Are you sure you want to reset all settings from the current list to the default values?
+dipilot_sensitivity = Sensitivity
+dipilot_shock = Vibration
+dipilot_smart_care_dialog = "When the system detects that there is a risk in your driving behavior,it will issue a voice prompt.
+Examples of voice prompts:
+Please turn on the turnsignal;
+Please pay attention to the speed control;
+Note:
+Smart caring voice prompts may interrupt the multimedia functions currently used by the vehicle.
+More details are found in the user manual."
+dipilot_smart_care_dialog_row = "When the system detects that there is a risk in your driving behavior,it will issue a voice prompt.
+Examples of voice prompts:
+Please turn on the turnsignal;
+Please pay attention to the speed control;
+Note:
+Smart caring voice prompts may interrupt the multimedia functions currently used by the vehicle."
+dipilot_smart_matrix_light = Smart matrix lighting
+dipilot_sound = Voice
+dipilot_sound_shock = Voice + vibration
+dipilot_speed_limit_range = ISA sensitivity
+dipilot_speed_limit_range_five_KPH = 5
+dipilot_speed_limit_range_negative_five_KPH = -5
+dipilot_speed_limit_range_negative_ten_KPH = -10
+dipilot_speed_limit_range_negative_zero_KPH = 0
+dipilot_speed_limit_range_ten_KPH = 10
+dipilot_standard = Standard
+dipilot_tablayout_title_active_safety = Active Safety
+dipilot_tablayout_title_ditrainer = DiTrainer
+dipilot_tablayout_title_driving_assist = Driving Assist
+dipilot_tablayout_title_parking_assist = Parking Assist
+dipilot_temperature_C = ℃
+dipilot_title_Automatic_parking = Automatic Parking
+dipilot_title_Boot_Remind = Start up reminder
+dipilot_title_Coach_mode = DiTrainer Mode
+dipilot_title_EPB = Electronic parking brake
+dipilot_title_Grade_Select = Grade selection
+dipilot_title_Grade_Select_text = The system provides drivers with 5 commonly used grades to select. After selecting a grade, the system will set different assist functions accordingly. Drivers can manually change the settings. When switching to different grades, the current functional settings will be automatically saved under the grade. The following functions that can be saved: lane assist system, traffic signs, blind spot monitoring, intelligent navigation, intelligent near/near light and intelligent care.
+dipilot_title_HDC = Hill descent control
+dipilot_title_Intelligent_driving = Intelligent Driving Recommendation
+dipilot_title_Steady_body_system = Electronic Stability Control OFF
+dipilot_title_ahead_traffic_crossing_warning = Front Cross Traffic Alert (FCTA)
+dipilot_title_andy = Handy
+dipilot_title_automatic_parking = Automatic Parking
+dipilot_title_blind_side_detect = Blind Side Detect
+dipilot_title_customize = Customization
+dipilot_title_dialog_hint = Note
+dipilot_title_dialog_messageemergency_braking = "Autonomous Emergency Braking (AEB):
+When travelling at speeds of 10 km/h and over, the AEB automatically applies a braking force to mitigate or avoid collision, along with an audible or visual alarm at the same time.
+Note:
+AEB is only an ancillary driving aid and cannot respond properly to all conditions. Whether or not the function will be triggered depends on the actual road conditions. Drivers must keep a safe distance from other vehicles, control their driving speed, and be ready to brake or manoeuvre when necessary, driving in a responsible manner.
+More details are found in the user manual."
+dipilot_title_dialog_messageemergency_braking_row = "Autonomous Emergency Braking (AEB):
+When travelling at speeds of 10 km/h and over, the AEB automatically applies a braking force to mitigate or avoid collision, along with an audible or visual alarm at the same time.
+Note:
+AEB is only an ancillary driving aid and cannot respond properly to all conditions. Whether or not the function will be triggered depends on the actual road conditions. Drivers must keep a safe distance from other vehicles, control their driving speed, and be ready to brake or manoeuvre when necessary, driving in a responsible manner."
+dipilot_title_dialog_ok = Confirm
+dipilot_title_driving_practice = Driving Practice
+dipilot_title_emergency_braking = Automatic emergency Braking(AEB)
+dipilot_title_esc_off = ESC OFF
+dipilot_title_forward_traffic_crossing_break = Front Cross Traffic Brake (FCTB)
+dipilot_title_keep_vehicle_stationary = Electronic parking brake can be released by shifting or stepping on the accelerator
+dipilot_title_new_driving = Beginner
+dipilot_title_open_door_warning = Door Open Warning (DOW)
+dipilot_title_panoramic_images = Panoramic view
+dipilot_title_parking_sensor = Reversing radar
+dipilot_title_people_and_cars = Extraordinary
+dipilot_title_rear_collision_warning = Rear Collision Warning (RCW)
+dipilot_title_rear_traffic_crossing_alert = Rear Cross Traffic Alert (RCTA)
+dipilot_title_reverse_images = Reverse view
+dipilot_title_superb_technology = Skilled
+dipilot_title_urgent_warning = Forward Collision Warning (FCW)
+dipilot_urban_check_dialog = Whether to enable Urban Navigation Pilot?
+dipilot_urban_navigation = Urban Navigation Pilot
+dipilot_urban_navigation_dialog = "Urban Navigation Pilot is a comfortable advanced driving assistance function, which is applicable to some Urban roads (HD map coverage). It can complete lane change, obstacle avoidance, speed adjustment and other operations from point A to point B according to the navigation under the effective monitoring of the driver.
+Note:
+Urban Navigation Pilot is suitable for some urban roads covered by HD map, and it requires clear lane lines, non-construction sections and other good road conditions. More details are found in the user manual. When enabled, the driver is still responsible for the safety of the vehicle. The driver should always be attentive and take over when necessary."
+dipilot_urban_navigation_dialog_row = "Urban Navigation Pilot is a comfortable advanced driving assistance function, which is applicable to some Urban roads (HD map coverage). It can complete lane change, obstacle avoidance, speed adjustment and other operations from point A to point B according to the navigation under the effective monitoring of the driver.
+Note:
+Urban Navigation Pilot is suitable for some urban roads covered by HD map, and it requires clear lane lines, non-construction sections and other good road conditions. When enabled, the driver is still responsible for the safety of the vehicle. The driver should always be attentive and take over when necessary."
+dipilot_urgent_lane = Urgent Lane Keeping
+dipilot_urgent_lane2 = Emergency Lane Keeping Assist (ELKA)
+dipilot_urgent_lane_close_dialog = Please confirm to disable the Emergency Lane Keep Assist. This action only effect the current journey
+dipilot_urgent_lane_open_dialog = "When the vehicle speed exceeds a certain value, and the vehicle is about to deviate from the lane to reach the edge of the lane, or when the oncoming vehicle is approaching and changing lanes which may cause danger, the system is activated and provides reverse steering torque to prevent the vehicle from crossing the edge of the road, and triggers an emergency lane keeping reminder simultaneously. Please refer to the Manual for details
+Note:
+ELKA is ADAS system. Regardless of whether the function is turned on, the driver must keep focused and keep the vehicle in control, and be responsible for driving safety"
+dipilot_urgent_lane_open_dialog_new = "When the vehicle speed exceeds a certain value, and the vehicle is about to deviate from the lane to reach the edge of the lane, or when the oncoming vehicle is approaching and changing lanes which may cause danger, the system is activated and provides reverse steering torque to prevent the vehicle from crossing the edge of the road, and triggers an emergency lane keeping reminder simultaneously. Please refer to the Manual for details
+Note:
+ELKA is ADAS system. Regardless of whether the function is turned on, the driver must keep focused and keep the vehicle in control, and be responsible for driving safety"
+dipilot_urgent_lane_open_dialog_row = "When the speed is > 60km/h and the vehicle is about to deviate from the road to the edge of the lane or the solid line of the road, or when the approaching vehicle or lane change is dangerous, the system activates and provides the reverse steering torque to prevent the vehicle from crossing the edge of the road, and triggers the emergency lane keep reminder. 
+Note:
+Emergency lane assistance is a driving assistance system. Whether this function is enabled or not, drivers need to pay attention, be sure to keep control of the vehicle, and be responsible for driving safety."
+error_icon_content_description = Error
+exposed_dropdown_menu_content_description = Show dropdown menu
+fab_transformation_scrim_behavior = com.google.android.material.transformation.FabTransformationScrimBehavior
+fab_transformation_sheet_behavior = com.google.android.material.transformation.FabTransformationSheetBehavior
+front_fog_title = Front Fog Lamp
+hello_blank_fragment = Hello blank fragment
+hide_bottom_view_on_scroll_behavior = com.google.android.material.behavior.HideBottomViewOnScrollBehavior
+icon_content_description = Dialog Icon
+item_view_role_description = Tab
+knob_lights_auto = AUTO
+knob_lights_lamplet = Position Lamp
+knob_lights_lowbeam = Dipped Beam
+knob_lights_off = OFF
+knob_lights_title = Headlight Control
+leak_canary_analysis_failed = Leak analysis failed
+leak_canary_class_has_leaked = %1$s leaked
+leak_canary_class_has_leaked_retaining = %1$s leaked %2$s
+leak_canary_could_not_save_text = LeakCanary was unable to save the analysis result.
+leak_canary_could_not_save_title = Could not save result.
+leak_canary_delete = Delete
+leak_canary_delete_all = Delete all
+leak_canary_delete_all_leaks_title = Are you sure you want to delete all leaks?
+leak_canary_display_activity_label = Leaks
+leak_canary_excluded_row = [Excluded] %s
+leak_canary_failure_report = "Please report this failure to http://github.com/square/leakcanary and share the heapdump file that caused it.
+"
+leak_canary_help_detail = "A memory leak is a programming error that causes your application to keep a reference to an object that is no longer needed. As a result, the memory allocated for that object cannot be reclaimed, eventually leading to an OutOfMemoryError crash.&lt;br> &lt;br>For instance, an Android activity instance is no longer needed after its &lt;i>onDestroy()&lt;/i> method is called, and storing a reference to that activity in a static field would prevent it from being garbage collected.&lt;br> &lt;br> LeakCanary identifies an object that is longer needed and finds the chain of &lt;font color='#9976a8'>references&lt;/font> that prevents it from being garbage collected.&lt;br> &lt;br> To fix a memory leak, you need to look at that chain and find which reference is causing the leak, i.e. which reference should have been cleared at the time of the leak. LeakCanary highlights with a red underline wave the &lt;b>&lt;u>&lt;font color='#9976a8'>references&lt;/font>&lt;/u>&lt;/b> that are the possible causes of the leak.&lt;br> &lt;br> Tap on each reference row for more details, tap again to close."
+leak_canary_help_title = Tap here to learn more
+leak_canary_leak_excluded = [Excluded] %1$s leaked
+leak_canary_leak_excluded_retaining = [Excluded] %1$s leaked %2$s
+leak_canary_leak_list_title = Leaks in %s
+leak_canary_no_leak_text = The GC was being lazy.
+leak_canary_no_leak_title = No leak found
+leak_canary_notification_analysing = Analyzing Heap Dump
+leak_canary_notification_channel = LeakCanary
+leak_canary_notification_dumping = Dumping Heap
+leak_canary_notification_foreground_text = LeakCanary is working.
+leak_canary_notification_message = Click for more details
+leak_canary_notification_reporting = Reporting LeakCanary result
+leak_canary_permission_not_granted = Please grant external storage permission, otherwise memory leaks will not be detected.
+leak_canary_permission_notification_text = Click to enable storage permission for %s.
+leak_canary_permission_notification_title = Leak detected, need permission
+leak_canary_share_heap_dump = Share heap dump
+leak_canary_share_leak = Share info
+leak_canary_share_with = Share with…
+leak_canary_storage_permission_activity_label = Storage permission
+leak_canary_toast_heap_dump = Dumping memory, app will freeze. Brrrr.
+lightsettings_day_driving_tips = Please make sure you shift to P and try again
+material_slider_range_end = Range end,
+material_slider_range_start = Range start,
+mtrl_badge_numberless_content_description = New notification
+mtrl_chip_close_icon_content_description = Remove %1$s
+mtrl_exceed_max_badge_number_content_description = More than %1$d new notifications
+mtrl_exceed_max_badge_number_suffix = %1$d%2$s
+mtrl_picker_a11y_next_month = Change to next month
+mtrl_picker_a11y_prev_month = Change to previous month
+mtrl_picker_announce_current_selection = Current selection: %1$s
+mtrl_picker_cancel = @android:string/cancel
+mtrl_picker_confirm = @android:string/ok
+mtrl_picker_date_header_selected = %1$s
+mtrl_picker_date_header_title = Select a Date
+mtrl_picker_date_header_unselected = Selected date
+mtrl_picker_day_of_week_column_header = Column of days: %1$s
+mtrl_picker_invalid_format = Invalid format.
+mtrl_picker_invalid_format_example = Example: %1$s
+mtrl_picker_invalid_format_use = Use: %1$s
+mtrl_picker_invalid_range = Invalid range.
+mtrl_picker_navigate_to_year_description = Navigate to year %1$s
+mtrl_picker_out_of_range = Out of range: %1$s
+mtrl_picker_range_header_only_end_selected = Start date – %1$s
+mtrl_picker_range_header_only_start_selected = %1$s – End date
+mtrl_picker_range_header_selected = %1$s – %2$s
+mtrl_picker_range_header_title = Select a Date Range
+mtrl_picker_range_header_unselected = Start date – End date
+mtrl_picker_save = Save
+mtrl_picker_text_input_date_hint = Date
+mtrl_picker_text_input_date_range_end_hint = End date
+mtrl_picker_text_input_date_range_start_hint = Start date
+mtrl_picker_text_input_day_abbr = d
+mtrl_picker_text_input_month_abbr = m
+mtrl_picker_text_input_year_abbr = y
+mtrl_picker_toggle_to_calendar_input_mode = Switch to calendar input mode
+mtrl_picker_toggle_to_day_selection = Tap to switch to selecting a day
+mtrl_picker_toggle_to_text_input_mode = Switch to text input mode
+mtrl_picker_toggle_to_year_selection = Tap to switch to selecting a year
+newenergy_accompany_statistics = Companion Statistics
+newenergy_accompany_statistics_drive_mileage = Mileage
+newenergy_accompany_statistics_reset = reset
+newenergy_accompany_statistics_reset_content = Are you sure to reset the subtotal mileage?
+newenergy_accompany_statistics_reset_title = Reset Mileage Subtotal
+newenergy_accompany_statistics_total_mileage = Total Mileage
+newenergy_accumulated_fuel_save = "Total fuel saved "
+newenergy_agreeing = Agree
+newenergy_ai_energy_management = AI-Energy Management
+newenergy_analysis_air_conditioner = A/C
+newenergy_analysis_average_energy_consumption = AEC
+newenergy_analysis_chart_current = current
+newenergy_analysis_current_mileage = Current Trip
+newenergy_analysis_distribution_introduction = "The energy consumption distribution refers to the proportion of energy consumption of driving, air conditioning, electrical appliances, and other four parts for this trip and the most recent 50 kilometers.
+1. Drive: Energy consumed by the engine and motor for driving;
+2. Air conditioning: Energy consumed by air conditioners and their accessories;
+3. Electrical appliances: meters, central control panels, lighting systems, other vehicle-mounted electrical appliances and energy consumed by external discharge;
+4. Other: Energy consumed to optimize performance such as thermal management;
+5. The energy consumption distribution of the current trip is displayed after about 1km of driving."
+newenergy_analysis_distribution_note = Energy Consumption Distribution
+newenergy_analysis_drive = Drive
+newenergy_analysis_electric = Electric
+newenergy_analysis_energy_consumption_distribution = Energy Consumption Distribution
+newenergy_analysis_energy_line = Energy Consumption Curve
+newenergy_analysis_energy_line_introduction = "1. It shows the equivalent energy consumption curve for the current trip or the past 50 km;
+2. The energy consumption distribution of the trip calculated and energy consumption suggestions proposed intelligently are detailed below to help you save energy;
+3. This energy consumption statistics do not include parking energy consumption;
+4. The average energy consumption for the current trip is displayed after approximately 1km."
+newenergy_analysis_invalid_value_ui = 0
+newenergy_analysis_invalid_value_ui_double = 0.0
+newenergy_analysis_last_50_km = Past 50 km
+newenergy_analysis_none = None
+newenergy_analysis_other = More
+newenergy_analysis_suggestion = Energy Consumption Suggestion
+newenergy_appointment_charging = Reservation charging
+newenergy_average_ele_consumption_unit = km·h/100km
+newenergy_average_elec_consumption = Cumulative average electricity consumption
+newenergy_average_elec_unit = kW·h/100km
+newenergy_average_elec_unit_hp_km = HP·h/100km
+newenergy_average_elec_unit_hp_mile = HP·h/100miles
+newenergy_average_elec_unit_kw_mile = kW·h/100miles
+newenergy_average_energy_consumption = Cumulative AEC
+newenergy_average_fuel_consumption = Cumulative average fuel consumption
+newenergy_average_fuel_consumption_unit = L/100km
+newenergy_average_fuel_unit = L/100km
+newenergy_average_fuel_unit_mpg = mpg
+newenergy_average_speed = Average speed
+newenergy_average_vehicle_speed = Average Speed
+newenergy_average_vehicle_speed_unit = km/h
+newenergy_battery_preheating = Battery Warm-up
+newenergy_battery_preheating_allowed_dialog_message = When the battery warm-up is on, the battery will heat up to a temperature range more appropriate for DC charging, shortening the DC charging time. However, this process will increase the energy consumption and you need to make sure your vehicle has enough range to reach the charging location. Please confirm if you want to enable this feature.
+newenergy_battery_preheating_allowed_dialog_open = Open
+newenergy_battery_preheating_dialog_message = "1.Turning on this function before charging at low temperatures reduces the DC charging time;
+2.After the battery temperature reaches the appropriate temperature range, the function is automatically turned off and needs to be turned on again the next time;
+3.This function is disabled when charging;"
+newenergy_battery_preheating_dialog_title = Enabling Battery Warm-up
+newenergy_battery_preheating_not_allowed_dialog_message = The current battery temperature is appropriate and no warm-up is required.
+newenergy_cancel = Cancel
+newenergy_charge_cycle_everyday_int = 1111111
+newenergy_charge_cycle_everyday_string = Everyday
+newenergy_charge_cycle_once_int = 0000000
+newenergy_charge_cycle_once_string = Once
+newenergy_charge_cycle_weekday_int = 1111100
+newenergy_charge_cycle_weekday_string = Every weekday
+newenergy_charge_cycle_weekend_int = 0000011
+newenergy_charge_cycle_weekend_string = Every weekend
+newenergy_charge_elec = Electricity for charging
+newenergy_charge_temp_ctl_dialog_message = When the charging intelligent temperature is turned on, you must connect the AC charging pile. Intelligent temperature can significantly improve the driving distance in cold weather, during the period will consume a little power of the charging pile, please confirm whether it is turned on?
+newenergy_charge_temp_ctl_state = Smart charging temperature-hold mode
+newenergy_charging_limit = Charging limitation
+newenergy_charging_limit_default = OFF
+newenergy_charging_port_electric_lock_anti_theft = Charging port lock
+newenergy_charging_port_electric_lock_anti_theft_msg = "Three anti-theft modes:
+a.Enable security:You need to unlock vehicle and then press the lock button to pull out the gun.
+b.Disable security:You only need to press the lock button and then pull out the gun.
+c.Intelligent anti-theft:When the vehicle is fully charged，you only need topress the lock button and then pull out the gun.
+When the vehicle isn’t fully charged，you still need to unlock vehicle and then press the lock button to pull out the gun."
+newenergy_charging_port_electric_lock_anti_theft_msg_2 = "Anti-theft modes:
+a.Enable security:You need to unlock vehicle and then press the lock button to pull out the gun.
+b.Disable security:You only need to press the lock button and then pull out the gun."
+newenergy_charging_port_electric_lock_anti_theft_off = Disable
+newenergy_charging_port_electric_lock_anti_theft_on = Enable
+newenergy_charging_port_electric_lock_anti_theft_smart = Smart
+newenergy_charging_timer_settings = Settings
+newenergy_charging_timer_title_1 = Charging timer 1
+newenergy_charging_timer_title_2 = Charging timer 2
+newenergy_clear_data = Reset data
+newenergy_current_value = Current value:
+newenergy_daily_use = Daily use
+newenergy_delete_itinerary_data_tips = Deletion has no impact on your statistics. Trip statistics does not show data of trips deleted. Delete?
+newenergy_delete_itinerary_data_title = Delete Travel Data
+newenergy_dialog_cancel = Cancel
+newenergy_dialog_confirm = Confirm
+newenergy_dialog_know = Got
+newenergy_disagreeing = Disagree
+newenergy_discharge_connected_message = please connect discharging connector within 10 min
+newenergy_discharge_limit = Discharge limit
+newenergy_discharge_limit_setting = Settings
+newenergy_discharge_low_power_message = Low power battery, discharge not applicable
+newenergy_discharge_mps_charge_abnormal = Discharge is suspended, the charging vehicle does not meet the charging conditions.
+newenergy_discharge_mps_charge_battery_type = Battery Type:
+newenergy_discharge_mps_charge_car_title = Charging vehicle
+newenergy_discharge_mps_charge_demand_ele = Demanding Current:
+newenergy_discharge_mps_charge_demand_volt = Demanding Voltage:
+newenergy_discharge_mps_charge_power_current = Current Power:
+newenergy_discharge_mps_charge_power_start = Starting Power:
+newenergy_discharge_mps_charge_single_section_allow_max_temp = Maximum Permissible Temperature Percell:
+newenergy_discharge_mps_charge_single_section_allow_max_volt = Maximum Permissible Voltage Percell:
+newenergy_discharge_mps_charge_single_section_max_temp = Maximum Temperature Percell:
+newenergy_discharge_mps_charge_single_section_max_volt = Maximum Voltage Percell:
+newenergy_discharge_mps_close = Close
+newenergy_discharge_mps_close_switch_hint = Turn on the Mobile Power Station, to charge a new energy car that meets the national standard of DC charging.
+newenergy_discharge_mps_connect_wait = To be connected
+newenergy_discharge_mps_connected_hint_msg = Please connect the gun within %1$s minutes
+newenergy_discharge_mps_connecting = Connecting
+newenergy_discharge_mps_detail_info = Details
+newenergy_discharge_mps_discharge_abnormal = Discharge is suspended, the discharging vehicle does not meet the discharge conditions.
+newenergy_discharge_mps_discharge_car_title = Discharging vehicle (this car)
+newenergy_discharge_mps_discharge_car_value = Power discharged
+newenergy_discharge_mps_discharge_connecting = Discharge connecting
+newenergy_discharge_mps_discharge_degrees = Power discharged:
+newenergy_discharge_mps_discharge_ele = Output Current:
+newenergy_discharge_mps_discharge_finished = Discharge Completed
+newenergy_discharge_mps_discharge_time = Time discharged:
+newenergy_discharge_mps_discharge_time_and_quantity = Time discharged %1$d h %2$d min, Power discharged %3$.1f
+newenergy_discharge_mps_discharge_volt = Output Voltage:
+newenergy_discharge_mps_discharging = Discharging
+newenergy_discharge_mps_distance_discharge_end_time = Discharging, it is estimated that %1$dh and %2$dm are left before the end of the discharge
+newenergy_discharge_mps_distance_discharge_end_time1 = Discharging, it is estimated that %1$sm are left before the end of the discharge
+newenergy_discharge_mps_distance_discharge_end_time2 = Discharging, it is estimated that %1$sh are left before the end of the discharge
+newenergy_discharge_mps_hour = Hour
+newenergy_discharge_mps_limit = Discharge limit
+newenergy_discharge_mps_low_power = Low battery power, the discharge function is temporarily unavailable.
+newenergy_discharge_mps_minute = Minute
+newenergy_discharge_mps_no_more_reminder = No more reminder
+newenergy_discharge_mps_off = Closed
+newenergy_discharge_mps_open = Open
+newenergy_discharge_mps_open_switch_reminder_info = 1. When charging the other vehicle, please pay attention to setting the discharge limit to keep the battery power required by the vehicle N2. In order to ensure charging safety, when the power battery of the charged vehicle is Li ion battery, its SOC may be set to 90% or lower.
+newenergy_discharge_mps_reminder_info = Reminder: Before pulling out the gun, please wait until the discharge is over, or manually turn off the discharge.
+newenergy_discharge_mps_safety_instructions = Safety Instructions
+newenergy_discharge_mps_safety_instructions_content = "1. Before discharging, please confirm that the charging ports of both vehicles are free of water stains and foreign objects.
+ 2.During the discharging process, the vehicles on both sides need to be kept parked, and please do not pull out the gun when charging.
+ 3. If the gun is found to be damaged, please do not discharge.
+ 4. Please do not use the discharge function in the open air when raining."
+newenergy_discharge_mps_setting = Mobile power station
+newenergy_discharge_mps_value_last = Last:
+newenergy_discharge_power_now = Current SOC:
+newenergy_discharge_soc_remainder = Remaining SOC:
+newenergy_discharge_success_message = Connecting completed ,discharging
+newenergy_discharge_tips_title = Note
+newenergy_discharge_value = Discharge
+newenergy_discharge_value_last = Last:
+newenergy_discharge_value_now = Current:
+newenergy_discharge_value_unit = kWh
+newenergy_discharge_vtol_off = OFF
+newenergy_discharge_vtol_on = ON
+newenergy_discharge_vtol_setting = Vehicle To Load (VTOL)
+newenergy_discharge_vtov_setting = VTOV external discharging
+newenergy_disclaimer = Disclaimer>>
+newenergy_disclaimer_title = Stand Still Charging Disclaimer
+newenergy_distance = Distance
+newenergy_drive_time = Driving time
+newenergy_e_cannot_set_energy_recycle_dialog_message = "Energy regeneration intensity can't be changed in E-Pedal mode"
+newenergy_e_pedal_mode = E-Pedal mode
+newenergy_e_pedal_open_dialog_message = Enter energy regeneration mode when throttle is released in E-Pedal mode
+newenergy_elec_unit = kW·h
+newenergy_elec_unit_hp = HP·h
+newenergy_endurance_mileage = Range
+newenergy_energy = Energy
+newenergy_energy_consumption = Energy
+newenergy_energy_display_type_title = Energy Display
+newenergy_energy_flow = Energy flow
+newenergy_energy_line_all_consumption = All
+newenergy_energy_line_average_elec_consumption_title = AVG
+newenergy_energy_line_average_elec_consumption_unit = wh/km
+newenergy_energy_line_average_elec_consumption_unit_canfd = kW·h/100km
+newenergy_energy_line_average_fuel_consumption_title = AVG
+newenergy_energy_line_average_fuel_consumption_unit = ml/km
+newenergy_energy_line_average_fuel_consumption_unit_canfd = L/100km
+newenergy_energy_line_clear_data = Clear data
+newenergy_energy_line_clear_data_dialog_message = Clear current data?
+newenergy_energy_line_elec_consumption = Elec Cns
+newenergy_energy_line_fuel_consumption = Fuel Cns
+newenergy_energy_management_mode = Energy Management Mode
+newenergy_energy_management_mode_introduction = "AI-Energy Management:
+After activating the AI-Energy Management, the vehicle will combine the data of navigation, environment and vehicle status to intelligently switch between fuel and electric power using AI algorithms, thereby reducing energy consumption during travel.
+
+SAVE mode:
+ 1.When you drive the car with the SAVE mode turned on and SOC drops below the target by a certain amount, the system will automatically adjust to its given SOC to make up for the difference. Fuel consumption and noise may increase in this process of battery energy reserve;
+ 2.When there is a larger demand on electricity generation on the spot, such as camping, rescue operation, and so on, it is recommended to switch to SAVE mode and set a higher SOC target to enhance user’s experience."
+newenergy_energy_management_mode_note = Notes for Energy Management Mode
+newenergy_energy_recycle = Energy regeneration
+newenergy_energy_recycle_disable = Adjustments are not allowed in the current driving mode
+newenergy_energy_recycle_larger = Larger
+newenergy_energy_recycle_standard = Standard
+newenergy_ev_mileage_display_mode = Display range on dashboard
+newenergy_ev_mileage_display_mode_dynamic = Dynamic
+newenergy_ev_mileage_display_mode_standard = Standard
+newenergy_ev_mileage_display_standard = Endurance mileage display standard
+newenergy_ev_mileage_display_standard_cltc = CLTC
+newenergy_ev_mileage_display_standard_cltc_content = China Light-Duty Vehicle Test Cycle-Passenger
+newenergy_ev_mileage_display_standard_cltc_standard = CLTC standard
+newenergy_ev_mileage_display_standard_current_mile = Current endurance mileage:
+newenergy_ev_mileage_display_standard_nedc = NEDC
+newenergy_ev_mileage_display_standard_nedc_content = New European Driving Cycle
+newenergy_ev_mileage_display_standard_nedc_standard = NEDC standard
+newenergy_external_charging_capacity = VTOL Charge
+newenergy_friday = Friday
+newenergy_fuel_unit = L
+newenergy_fuel_unit_gal = Gal
+newenergy_gear_for_charging = Power for Charging
+newenergy_hello_blank_fragment = Hello newenergy blank fragment
+newenergy_high_power = High-Power
+newenergy_history_average_ele_consumption = Average Battery Use
+newenergy_history_average_fuel_consumption = Average Fuel Consumption
+newenergy_history_ele_consumption = Electricity Consumption
+newenergy_history_ele_consumption_unit = kW·h
+newenergy_history_fuel_consumption = Fuel Consumption
+newenergy_history_fuel_consumption_unit = L
+newenergy_history_total_fuel_consumption = Total Fuel Consumption
+newenergy_informed_and_agree = "\u0009\u0009In the process of energy conversion, there is a certain loss, please be careful to predict the mileage, and use this function cautiously; 
+\u0009\u0009In extreme cold, high temperature and other special environments, the power generation may decrease.Please refer to the real-time power generation displayed by the dashboard; 
+\u0009\u0009When the function is on, please ensure that the vehicle is placed in an open and well-ventilated environment to avoid safety hazards in the process of power generation. 
+
+I have carefully read and understand risks above"
+newenergy_invalid_temporariness = Stand still charging is invalid temporariness！
+newenergy_invalid_value_ui = ---
+newenergy_last_time_fuel_save = ", last time saved "
+newenergy_line_base_mileage_10_km = 10km
+newenergy_line_base_mileage_25_km = 25km
+newenergy_line_base_mileage_50_km = 50km
+newenergy_long_range = Long Range
+newenergy_long_range_dialog_message = "After Long Range is turned on, it can increase the EV range
+Warm Prompt:
+1.After Long Range is turned on, ECO will be ON, and SAVE is unavailable
+2.To meet power requirements, Long Range will exit automatically when driving at high speeds for a long time with low battery"
+newenergy_long_range_dialog_not_show_again = No more reminders
+newenergy_long_range_dialog_ok = OK
+newenergy_long_range_message = When turned on, it can increase the pure electric range
+newenergy_long_trip = Long trip
+newenergy_low_power = Low-Power
+newenergy_memory_save_state = SAVE memory
+newenergy_mile_a = Mileage A
+newenergy_mile_b = Mileage B
+newenergy_mile_unit = km
+newenergy_mile_unit_miles = miles
+newenergy_monday = Monday
+newenergy_mps_battery_type_1 = Lead-acid battery
+newenergy_mps_battery_type_2 = Ni-MH battery
+newenergy_mps_battery_type_3 = Lithium iron phosphate battery
+newenergy_mps_battery_type_4 = Lithium manganese battery
+newenergy_mps_battery_type_5 = Lithium Cobalt Oxide Battery
+newenergy_mps_battery_type_6 = Ternary polymer lithium battery
+newenergy_mps_battery_type_7 = Li-polymer battery
+newenergy_mps_battery_type_8 = LTO battery
+newenergy_mps_battery_type_9 = ---
+newenergy_no_data = None
+newenergy_ok = OK
+newenergy_once = Once
+newenergy_open = Open
+newenergy_percent = %
+newenergy_power_protect_force = SAVE
+newenergy_power_protect_smart = AUTO
+newenergy_saturday = Saturday
+newenergy_save_electricity_message = "When setting a target SOC, the vehicle would try to keep the real SOC to the target ，the default target Value is 25%;
+•      When the destination is convenient for vehicle charging, to make the best use of the electric driving power and reduce the fuel consumption, a LOWER target SOC is suggested!
+•      When the destination is NOT convenient for vehicle charging, and there might be unavoidable traffic jam, or mountain road, or other special drive conditions in the half way, a HIGHER target SOC is suggested!
+
+AUTO/SAVE mode is related to the vehicle energy management priority;
+•      AUTO: Prefer to the fuel economy, also take the battery power keeping into consideration;
+•      SAVE: Prefer to keep vehicle battery power, and try to get close to the target SOC;"
+newenergy_save_electricity_message_1 = When setting a target SOC, the vehicle would try to keep the real SOC to the target ，the default target Value is 
+newenergy_save_electricity_message_2 = "%;
+•      When the destination is convenient for vehicle charging, to make the best use of the electric driving power and reduce the fuel consumption, a LOWER target SOC is suggested!
+•      When the destination is NOT convenient for vehicle charging, and there might be unavoidable traffic jam, or mountain road, or other special drive conditions in the half way, a HIGHER target SOC is suggested!
+
+AUTO/SAVE mode is related to the vehicle energy management priority;
+•      AUTO: Prefer to the fuel economy, also take the battery power keeping into consideration;
+•      SAVE: Prefer to keep vehicle battery power, and try to get close to the target SOC;"
+newenergy_save_function_memory_dialog_message = After turning on this function, if the current forced power protection is turned on, the next time you start the vehicle, it will continue to keep the forced power protection on.
+newenergy_save_mode_function_introduction = "Function Introduction:
+ 1. When you drive the car with the SAVE mode turned on and SOC drops below the target by a certain amount, the system will automatically adjust to its given SOC to make up for the difference. Fuel consumption and noise may increase in this process of battery energy reserve;
+ 2. When you drive the car with the SAVE mode turned off, the vehicle will manage its power reserve according to the driving mode, environment, driver’s behavior, etc., on the basis of economical mode.
+
+
+ Tips:
+ 1. On a short-distance drive, it is recommended to turn off the SAVE mode to improve your car’s energy economy;
+ 2. For a long-distance travel or there is a larger demand on electricity generation on the spot, such as camping, rescue operation, and so on, it is recommended to turn on the SAVE mode and set a higher SOC target to enhance user’s experience."
+newenergy_save_mode_note = Notes for SAVE mode
+newenergy_smart_charging = Smart Charging
+newenergy_smart_travel = Smart travel
+newenergy_soc_approaches_target = When the current SOC approaches the target value
+newenergy_soc_dialog_title = Target SOC Setting Function Instruction
+newenergy_soc_disabled_message = To make sure vehicle in a good performance, this range is not available temporarily.
+newenergy_soc_higher_current = Please switch to P gear and HEV mode, and SOC setting is higher than the current value
+newenergy_soc_lower_target = When the current SOC is lower than the target value
+newenergy_soc_settings = SOC settings
+newenergy_soc_target = SOC target
+newenergy_speed_unit = km/h
+newenergy_speed_unit_mph = mph
+newenergy_stand_still_charging = Stand Still Charging
+newenergy_stand_still_charging_function_tips = Stand Still Charging Function Tips
+newenergy_stand_still_charging_function_tips_message = "\u0009\u0009The function is only allowed when the vehicle is in P gear, HEV mode, and the battery power is lower than the target value;
+\u0009\u0009When the function is turned on,the engine will start to generate electricity and produce noise and exhaust gas. Please place the vehicle in a well-ventilated environment;
+\u0009\u0009The function is automatically turned off when the current SOC approaches the target value"
+newenergy_start_charging_time = Start charging time
+newenergy_subtotal_mileage = Mileage Subtotal
+newenergy_sunday = Sunday
+newenergy_tablayout_label_charge = ChargeSettings
+newenergy_tablayout_label_discharge = DischargeSettings
+newenergy_tablayout_label_energy_consumption_analysis = Energy Consumption
+newenergy_tablayout_label_energy_line = EnergyLine
+newenergy_tablayout_label_energy_list = Energy consumption list
+newenergy_tablayout_label_energy_management = Energy
+newenergy_tablayout_label_history_energy = Historical Energy Consumption
+newenergy_tablayout_label_pre_sale_mode = Pre-sales Mode
+newenergy_target_recharging_soc = Target recharging SOC
+newenergy_thursday = Thursday
+newenergy_time_statistics = Time Statistics
+newenergy_time_unit = h
+newenergy_total_fuel_consumption = Total fuel consumption
+newenergy_total_mile = Total mileage
+newenergy_travel_statistics = Trip Statistics
+newenergy_travel_statistics_consumption = Electricity+Fuel
+newenergy_travel_statistics_duration = Duration
+newenergy_travel_statistics_edit = Edit
+newenergy_travel_statistics_mileage = Mileage
+newenergy_travel_statistics_no_select = Not Selected
+newenergy_travel_statistics_rmb = ¥
+newenergy_travel_statistics_select = %1$d items have been selected
+newenergy_travel_statistics_tip = 仅显示最近7天数据
+newenergy_travel_statistics_unit_h = h
+newenergy_travel_statistics_unit_kWh = kW·h +
+newenergy_travel_statistics_unit_km = km
+newenergy_tuesday = Tuesday
+newenergy_vehicle_charge_timer_friday = Fri
+newenergy_vehicle_charge_timer_monday = Mon
+newenergy_vehicle_charge_timer_once = Once
+newenergy_vehicle_charge_timer_saturday = Sat
+newenergy_vehicle_charge_timer_sunday = Sun
+newenergy_vehicle_charge_timer_thursday = Thu
+newenergy_vehicle_charge_timer_tuesday = Tue
+newenergy_vehicle_charge_timer_wednesday = Wed
+newenergy_warm_tips_dialog_title = Note
+newenergy_wednesday = Wednesday
+nfcUwb_ios_message = "iPhone XS and above models, latest iOS system version support opening NFC keys. 
+iPhone 11 and above models, latest iOS system version support the activation of UWB keys."
+nfcUwb_key_name = NFC&amp;UWB Digital Key
+nfc_OK = OK
+nfc_acc_attr_other = friend’s key
+nfc_acc_attr_owner = owner’s key
+nfc_add_agree = Read and agree BYD
+nfc_add_agree_Dynasty = Read and agree BYD Dynasty
+nfc_add_agree_Ocean = Read and agree BYD Ocean Auto
+nfc_add_key = NFC Digital Key
+nfc_add_key_p_n = The car is not in Park or Neutral. In order to ensure safety, apple Car Key paring is disabled.
+nfc_add_message = "1、This process will add Owner’s iPhone as the car key, after adding, you can use the iPhone to lock or unlock 
+the door, start the car, and share the car key with other Apple Users;
+
+2、Pay attention to ensure that the physical key is in the car before adding;
+
+3、If you use an Android phone, please add your Phone as the car key on the app of BYD."
+nfc_add_message_Dynasty = "1、This process will add Owner’s iPhone as the car key, after adding, you can use the iPhone to lock or unlock 
+the door, start the car, and share the car key with other Apple Users;
+
+2、Pay attention to ensure that the physical key is in the car before adding;
+
+3、If you use an Android phone, please add your Phone as the car key on the app of BYD Dynasty."
+nfc_add_message_Ocean = "1、This process will add Owner’s iPhone as the car key, after adding, you can use the iPhone to lock or unlock 
+the door, start the car, and share the car key with other Apple Users;
+
+2、Pay attention to ensure that the physical key is in the car before adding;
+
+3、If you use an Android phone, please add your Phone as the car key on the app of BYD Ocean Auto."
+nfc_add_more_note = help>
+nfc_add_start_add = Add now
+nfc_add_user_agreement_all = 《Digital key user service agreement》
+nfc_android = Android
+nfc_android_message = Please create your key in the BYD App
+nfc_android_message_Dynasty = Please create your key in the BYD Dynasty App
+nfc_android_message_Ocean = Please create your key in the BYD Ocean Auto App
+nfc_android_message_fromServer = Please create your key in the %s
+nfc_app_open_tip = Click to view different system usage methods
+nfc_app_open_topic = Please log in to the BYD Auto app on your mobile phone to view supported models and activate them
+nfc_app_open_topic_fromServer = Please log in to the %s App on your phone to view supported models and activate them
+nfc_apple = iPhone
+nfc_apple_add_now = Subscribe
+nfc_apple_add_now_no_password = Subscribe
+nfc_apple_cant_add = If you need to support more digital car keys, please go to the mobile car app to add them
+nfc_apple_message = You have successfully created your iPhone digital car key. For more, use the Wallet App in your iPhone to share the key.
+nfc_change_phone = Swap
+nfc_change_phone_fail = Replacement failed, please try again later
+nfc_change_phone_message = "Changing the phone will remove the existing owner key
+are you sure to proceed?"
+nfc_change_phone_ok = Yes
+nfc_confirm = Confirm
+nfc_delete_all_key = Remove all keys
+nfc_delete_all_key_button = Delete
+nfc_delete_all_key_message = "Are you sure to remove all digital keys on your Apple devices?
+(Please delete the digital keys on your Android devices one by one on the key list.)"
+nfc_delete_button = Delete
+nfc_delete_fail = Delete failed, please try again later.
+nfc_delete_message = Delete this key?
+nfc_delete_one_key_message = Please confirm whether to remove the current key?
+nfc_delete_success = Delete success
+nfc_delete_title = Delete
+nfc_device_name_device = Device
+nfc_device_name_phone = Phone Number
+nfc_disabled = disabled
+nfc_dual_pair_again = Try again
+nfc_dual_pair_confirm_message = "Please enter the password on your iPhone
+(Password has been sent to your iPhone via SMS)"
+nfc_dual_pair_fail = "Owner pairing failed, please make sure to turn off the Express Mode of the transit cards in your Wallet.
+If you are still having problems, please contact the BYD customer service hotline at 400-830-3666."
+nfc_dual_pair_fail_Dynasty = "Owner pairing failed, please make sure to turn off the Express Mode of the transit cards in your Wallet.
+If you are still having problems, please contact the BYD Dynasty customer service hotline at 400-830-3666."
+nfc_dual_pair_fail_Ocean = "Owner pairing failed, please make sure to turn off the Express Mode of the transit cards in your Wallet.
+If you are still having problems, please contact the BYD Ocean Auto customer service hotline at 400-830-3666."
+nfc_dual_pair_fail_fromServer = "Owner pairing failed, please make sure to turn off the Express Mode of the transit cards in your Wallet.
+If you are still having problems, please contact the BYD customer service hotline at %s."
+nfc_dual_pair_fail_other = "Owner pairing failed, please try again.
+If you are still having problems, please contact the BYD customer service hotline at 400-830-3666."
+nfc_dual_pair_fail_other_Dynasty = "Owner pairing failed, please try again.
+If you are still having problems, please contact the BYD Dynasty customer service hotline at 400-830-3666."
+nfc_dual_pair_fail_other_Ocean = "Owner pairing failed, please try again.
+If you are still having problems, please contact the BYD Ocean customer service hotline at 400-830-3666."
+nfc_dual_pair_fail_other_fromServer = "Owner pairing failed, please try again.
+If you are still having problems, please contact the BYD customer service hotline at %s."
+nfc_dual_pair_fail_password = Owner pairing failed,Incorrect password.
+nfc_dual_pair_prep_message = Place your phone face forward on the console reader sensor area
+nfc_dual_pair_success = Success
+nfc_dual_pair_success_message = You can use this key now
+nfc_dual_pairing_message = Creating your NFC digital key, please do not move your iPhone.
+nfc_empty = You can add your phone digital car key here. Before adding, please make sure the physical key is in the car.
+nfc_fault_code = Acquisition failed. The fault code is
+nfc_foot_text1 = Scan by Phone
+nfc_foot_text2 = Read NFC User Guide
+nfc_han_pair_prep_message = Please put your iPhone or smart watch face forward on the console reader sensor area in 2 minutes.
+nfc_inactive = inactive
+nfc_intermination = Removing
+nfc_ios_message = Support iPhone XS with above models, latest iOS system version.
+nfc_key_bind_account = Bind Account
+nfc_key_bind_dialog_cancel = Cancel
+nfc_key_bind_dialog_msg = If you bind Digital Key and BYD Account, you can automatically log in to the Account after unlocking, and synchronize personalized data and services. Do you want to bind now?
+nfc_key_bind_dialog_sure = Bind Account
+nfc_key_bind_dialog_title = Bind Digital Key and Account
+nfc_key_bind_failed = Bind failed
+nfc_key_bind_success = Bind successfully
+nfc_key_card_name = card
+nfc_key_close = Close
+nfc_key_device_name = --
+nfc_key_name = NFC Digital Key
+nfc_key_pair_introduce = IPhone Digital Key Opening Guide
+nfc_key_permission_park = Valet Parking
+nfc_key_permission_trunk = Open the trunk only
+nfc_key_permission_unlock = Unlock only
+nfc_key_share_device_name = Unknown Key
+nfc_key_unbind_account = Unbind
+nfc_key_unbind_dialog_cancel = Cancel
+nfc_key_unbind_dialog_one_msg = The current Key has been bound to the Account
+nfc_key_unbind_dialog_sure = Unbind
+nfc_key_unbind_dialog_title = Unbind
+nfc_key_unbind_dialog_two_msg = . After unbinding, the current Key will not automatically log in to the Account. Are you sure you to unbind?
+nfc_key_unbind_failed = Unbind failed
+nfc_key_unbind_success = Unbind successfully
+nfc_key_warning_N_P = For your safety, please shift to ’P’ or ’N’ before proceeding.
+nfc_key_warning_bt_go_on = Proceed
+nfc_key_wearable_name = wearable device
+nfc_keyless_start = keyless start
+nfc_keyless_start_60s = 60s
+nfc_keyless_start_default = default time
+nfc_keyless_start_info = After the digital key is unlocked, the vehicle can be started keyless for a period of time, and the specific time is subject to the actual model configuration; after the timeout, please bring the key to start the vehicle or re-acquire the keyless start permission.
+nfc_loading = loading...
+nfc_long_term_validity = Long term validity
+nfc_mr_pair_prep_message = Place your phone face forward on the console reader sensor area
+nfc_network_unavailable = Network unavailable, please try again later
+nfc_no_network = Network unavailable, please try again later
+nfc_no_permission = No key detected, No operation permission.
+nfc_no_vin = "can't get the value, please try again later"
+nfc_offline_delete = This key has been removed
+nfc_pair_confirm = Confirm
+nfc_pair_confirm_message = "Steps to follow:
+1、Please hold the head of your phone to the ‘NFC’ icon on the left rear-view mirror within 2 minutes;
+2、Follow the notification on your phone and enter the password (sent to the owner’s phone via SMS by default);
+3、Hold the head of your phone to the ‘NFC’ icon on the left rear-view mirror again until the key is created successfully."
+nfc_pair_prep = Prepare
+nfc_pair_prep_message = "Steps to follow:
+1、Please hold the head of your phone to the ‘NFC’ icon on the left rear-view mirror within 2 minutes;
+2、Follow the notification on your phone and enter the password (sent to the owner’s phone via SMS by default);
+3、Hold the head of your phone to the ‘NFC’ icon on the left rear-view mirror again until the key is created successfully."
+nfc_pair_time_out = Prepare Time Out
+nfc_pair_time_out_no_phone = Time out, please make sure your iPhone is on the reader sensor area.
+nfc_pair_time_out_unfinished = Time out, please try again
+nfc_pairing = Adding…
+nfc_pairing_message = Please make sure the iPhone stays in contact with the NFC reader in the left rear view mirror
+nfc_pass_id = Number
+nfc_response_out_time = Response timeout
+nfc_search_apple_timeout = NFC function not configured
+nfc_service_start_date = Service Start time
+nfc_setting = Settings
+nfc_suspend = suspended
+nfc_tang_pair_prep_message = Please put your iPhone face on the console reader sensor area in 2 minutes.
+nfc_time_out = time out
+nfc_timeout = Network unavailable, please try again later
+nfc_tip = Tip
+nfc_tip_message = Please make sure the physical key is in the car
+nfc_title = Last update time %1$s
+nfc_try_again = Try again
+nfc_type_card = Card
+nfc_type_phone = Phone
+nfc_type_sim = SIM Card
+nfc_type_wristband = Bracelet
+nfc_user_agreement = 《NFC digital key user service agreement》
+nfc_user_service_agreement = Digital Key User Service Agreement
+nfc_valid_until = Valid until
+password_toggle_content_description = Show password
+path_password_eye = M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM12,9c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3 -1.34,-3 -3,-3z
+path_password_eye_mask_strike_through = M2,4.27 L19.73,22 L22.27,19.46 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z
+path_password_eye_mask_visible = M2,4.27 L2,4.27 L4.54,1.73 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z
+path_password_strike_through = M3.27,4.27 L19.74,20.74
+rear_fog_title = Rear Fog Lamp
+refrigerator_title = Refrigerator
+remote_location_message = Remote location is disabled, please turn on location service to enable it.
+remote_location_positive_button = To open
+remote_location_title_tips = Activate the location service?
+reset_tips = This will restore all settings on this page to the default values. Are you sure to continue?
+search_menu_title = Search
+status_bar_notification_info_overflow = 999+
+stop_charging_final_max_value = 80%
+stop_charging_final_min_value = 25%
+stop_charging_min_value = 25
+unit_air_pressure = Air pressure
+unit_air_pressure_bar = bar
+unit_air_pressure_kap = kPa
+unit_air_pressure_psi = psi
+unit_fuel_consumption_and_distance = Distance/ Fuel Consumption
+unit_fuel_consumption_and_distance_1 = km,L
+unit_fuel_consumption_and_distance_2 = mi,Gal(GB)
+unit_fuel_consumption_and_distance_3 = mi,Gal(US)
+unit_fuel_consumption_and_distance_4 = km
+unit_fuel_consumption_and_distance_5 = mile
+unit_fuel_consumption_and_distance_ev = Distance
+unit_power = Power
+unit_power_hp = HP
+unit_power_kw = kW
+unit_reset = Default
+unit_temperature = Temperature
+unit_temperature_C = ℃
+unit_temperature_F = ℉
+uwb_add_key = NFC&amp;UWB Digital Key
+uwb_add_user_agreement = 《Digital key user service agreement》
+vehiclehealth_am = AM
+vehiclehealth_at_fluid_reset = Reset AT fluid life
+vehiclehealth_battery_fluid_reset = Reset battery coolant life
+vehiclehealth_brake_fluid_reset = Reset brake fluid life
+vehiclehealth_car_status = CarStatus
+vehiclehealth_close_dialog = Close
+vehiclehealth_control_fluid_reset = Reset motor coolant life
+vehiclehealth_days_setting_text = set as service time
+vehiclehealth_detect = Measurement
+vehiclehealth_detect_over = Measurement Complete
+vehiclehealth_fault_prompt_lvps = LVPS exception, please drive to the service shop for inspection and repair.
+vehiclehealth_fault_prompt_vehicle_power = Vehicle power limited, please drive to the service shop for inspection and repair.
+vehiclehealth_fluid_battery_name = Battery coolant
+vehiclehealth_fluid_battery_remain_life = Remaining Life Of Battery Coolant
+vehiclehealth_fluid_brake_name = Brake fluid
+vehiclehealth_fluid_brake_remain_life = Remaining Life Of Brake Fluid
+vehiclehealth_fluid_control_name = Motor coolant
+vehiclehealth_fluid_control_remain_life = Remaining Life Of Long Effective Coolant
+vehiclehealth_front_wiper = Front wiper check
+vehiclehealth_has_issue = Vehicle Has %1$d Error
+vehiclehealth_hello_blank_fragment = Hello vehiclehealth blank fragment
+vehiclehealth_invalid_value_ui = ---
+vehiclehealth_issue_abs_system = Check ABS
+vehiclehealth_issue_ac_hot = Air conditioning thermal management failure, please contact service shop to repair
+vehiclehealth_issue_ac_limit = In order to ensure the power battery intelligent temperature control effect, the air conditioning function is limited
+vehiclehealth_issue_ac_warm_diesel = Air conditioning heater fuel is insufficient, please add diesel in time
+vehiclehealth_issue_acc = Check ACC system
+vehiclehealth_issue_add_fuel = Please add fuel
+vehiclehealth_issue_aeb = Check multimedia controller
+vehiclehealth_issue_aebs = Check AEB system
+vehiclehealth_issue_ai_falt = The intelligent driving fails, please take over manually
+vehiclehealth_issue_air_condication_hot = ACTMS malfunction
+vehiclehealth_issue_ap_limit = Self-parking is limited
+vehiclehealth_issue_auto_brake = Automatic emergency braking is limited
+vehiclehealth_issue_battery_low = Low power and limited power, please stop safely and contact service shop
+vehiclehealth_issue_battery_low_out = The battery is low and the car is about to power off
+vehiclehealth_issue_bds = Check BSD system
+vehiclehealth_issue_belt_ele = Please check the motor pretensioning belt system
+vehiclehealth_issue_blind_limit = Blind spot monitoring is limited
+vehiclehealth_issue_brake_pad = Check brake pad
+vehiclehealth_issue_brake_pedal_down = Acceleration and brake pedal at the same time, will accelerate the brake pad wear, please drive carefully
+vehiclehealth_issue_braking_system = Check braking system
+vehiclehealth_issue_break_wear = Check brake pad
+vehiclehealth_issue_camera_unuse = The environment is limited and the smart camera is not available
+vehiclehealth_issue_car_charge = Please check the on-board charging system
+vehiclehealth_issue_cell_low_power = The power battery is low, please stop discharging
+vehiclehealth_issue_charging_equipment = Check charging equipment
+vehiclehealth_issue_charging_system = Check charging system
+vehiclehealth_issue_check_abs = Please check the ABS system
+vehiclehealth_issue_check_brake = Please check the brake system, please stop safely and contact service shop
+vehiclehealth_issue_check_epb = Please check the electronic parking system
+vehiclehealth_issue_check_esp = Please check the ESC system
+vehiclehealth_issue_check_hdc = Please check the HDC system
+vehiclehealth_issue_check_monitor = Please check the oil monitoring system
+vehiclehealth_issue_check_net = Please check the vehicle network, please stop safely and contact service shop
+vehiclehealth_issue_check_park_sys = Please check the brake system
+vehiclehealth_issue_check_power = Please check the power system, please stop safely and contact service shop
+vehiclehealth_issue_check_power_sys = Please check the power generation system
+vehiclehealth_issue_check_sys = Please check the SRS system
+vehiclehealth_issue_check_trans = Please check the transmission system, please stop safely and contact service shop
+vehiclehealth_issue_check_trans_sys = Please check the transmission system
+vehiclehealth_issue_clutch_high = Clutch temperature is high, please stop safely
+vehiclehealth_issue_cool_high = Engine coolant temperature is too high
+vehiclehealth_issue_cool_high_stop = Engine coolant temperature is too high, please stop safely and contact service shop
+vehiclehealth_issue_cruise_limit = Adaptive cruise function is limited
+vehiclehealth_issue_discharge_device = Please check the discharge equipment
+vehiclehealth_issue_driver_take = Please manually take over and press the emergency exit button to exit the intelligent driving mode
+vehiclehealth_issue_ele_park = Electronic parking is not activated
+vehiclehealth_issue_engine_accessary_limited = Engine accessory functionally limited
+vehiclehealth_issue_engine_assessory = Engine accessories are functionally limited
+vehiclehealth_issue_engine_coolant = Low coolant level
+vehiclehealth_issue_engine_speed_high = Engine rotate speed too high
+vehiclehealth_issue_engine_start = Engine start failure, please drive to safe area and stop for inspection
+vehiclehealth_issue_engine_sys = Please check the engine system
+vehiclehealth_issue_engine_system = Check engine system
+vehiclehealth_issue_epb = >Check EPB system
+vehiclehealth_issue_epb_fail = Insufficient parking capability, risk of slipping
+vehiclehealth_issue_esp = Check ESC system
+vehiclehealth_issue_ev_limit = Restricted EV Function
+vehiclehealth_issue_ev_power_limit = The vehicle forced enters EV mode, power limited
+vehiclehealth_issue_ev_powertrain = Limited EV mode
+vehiclehealth_issue_front_light = Please check the headlight system
+vehiclehealth_issue_front_radar = Please check the front millimeter wave radar
+vehiclehealth_issue_gear_sys = Please check the gear system
+vehiclehealth_issue_gearbox_adapt = The gearbox is adapting, please wait
+vehiclehealth_issue_gpf_live = GPF needs to be regenerated, please contact the service store
+vehiclehealth_issue_hdc = Check HDC system
+vehiclehealth_issue_high_oil_lv = The oil level is too high
+vehiclehealth_issue_hma = Check HMA system
+vehiclehealth_issue_iron = Starting iron battery is out of order, do not turn off and drive to the service shop for repair
+vehiclehealth_issue_iron_battery = Please check the starting iron battery system
+vehiclehealth_issue_key_battery = The battery of the key is low. Please replace the battery as soon as possible
+vehiclehealth_issue_key_days = The communication is abnormal. There are %1$d days left before the key function expires. Please contact the 4S shop to deal with it as soon as possible
+vehiclehealth_issue_key_hours = The communication is abnormal. There are only %1$d hours left before the key function expires. Please contact the 4S shop to deal with it as soon as possible
+vehiclehealth_issue_key_in_car = No key detected. Please confirm if the key is in the car
+vehiclehealth_issue_key_start = No key detected. Please start the vehicle after placing the key near the radio frequency reader
+vehiclehealth_issue_l_headlamp = Check left headlight system
+vehiclehealth_issue_lane_departure = Lane departure function is limited
+vehiclehealth_issue_lane_keep = Lane keeping function is limited
+vehiclehealth_issue_las = Check VRU system
+vehiclehealth_issue_ld = Check LDWS
+vehiclehealth_issue_leave_car = Please evacuate the vehicle as soon as possible
+vehiclehealth_issue_lf_light = Please check the left headlight system
+vehiclehealth_issue_low_brake_fluid_level = Low brake fluid level
+vehiclehealth_issue_low_cooler = Coolant level is low
+vehiclehealth_issue_low_driver_limit = Low power battery, limited driving power
+vehiclehealth_issue_low_fuel_level = Brake fluid level is low, please stop safely and contact service shop
+vehiclehealth_issue_low_oil_lv = The oil level is too low
+vehiclehealth_issue_low_oil_pressure = Low engine oil pressure
+vehiclehealth_issue_low_power_ac_limit = Low power battery and limited air conditioning
+vehiclehealth_issue_low_power_limit = Low battery and limited power
+vehiclehealth_issue_low_power_system = Check low voltage power supply system
+vehiclehealth_issue_low_tyre = Tire pressure low, please check the tire pressure
+vehiclehealth_issue_low_vol = The low voltage power supply system is out of order. Please stop safely and contact service store
+vehiclehealth_issue_low_voltage_battery = Insufficient low voltage battery power
+vehiclehealth_issue_low_voltage_battery_issue = Low voltage battery malfunction
+vehiclehealth_issue_lp = Check LKS
+vehiclehealth_issue_lv_supply = Please check the low voltage power supply system
+vehiclehealth_issue_mem_sys = Please check the memory system
+vehiclehealth_issue_memory = Check memory system
+vehiclehealth_issue_mfvc = Multimedia controller is functionally limited
+vehiclehealth_issue_moonroof = Please check the skylight system
+vehiclehealth_issue_mul_video = Please check the multi-function video controller
+vehiclehealth_issue_need_charge = Please charge in time
+vehiclehealth_issue_need_maintain = Please go to the BYD authorized service store for maintenance immediately
+vehiclehealth_issue_no_key = No car keys detected
+vehiclehealth_issue_obc_system = Check OBC system
+vehiclehealth_issue_oil_monitor = Check engine oil detection system
+vehiclehealth_issue_oil_press = Oil pressure is low, please stop safely and contact service shop
+vehiclehealth_issue_out_charge = Please check the outside charging equipment
+vehiclehealth_issue_out_charge_stop = The external discharge function is about to shut down. Please stop using it
+vehiclehealth_issue_park_unrelease = Parking brake is not lifted
+vehiclehealth_issue_park_weak = Parking force is insufficient, there is a risk of sliding
+vehiclehealth_issue_pebs = Check PCW system
+vehiclehealth_issue_pemwr = Check MMW system
+vehiclehealth_issue_person_detec = Please check the pedestrian detection system
+vehiclehealth_issue_pot_close = Charging port cover is not closed properly
+vehiclehealth_issue_power_generation_system = Check power generating system
+vehiclehealth_issue_power_sys = Please check the power system
+vehiclehealth_issue_powertrain_system = Check power system
+vehiclehealth_issue_predictive_sys = Please check the predictive collision alarm system
+vehiclehealth_issue_r_headlamp = Check right headlight system
+vehiclehealth_issue_remote_drive = For your safety, the remote control drive is suspended
+vehiclehealth_issue_shift_system = Check gear system
+vehiclehealth_issue_slk = Check TSR system
+vehiclehealth_issue_srs = Check SRS
+vehiclehealth_issue_steer_sys = Please check the steering system, stop safely and contact the service store
+vehiclehealth_issue_steering_system = Check steering system
+vehiclehealth_issue_switch_p = Please switch gear to P
+vehiclehealth_issue_time_recent = Recent
+vehiclehealth_issue_time_yesterday = YTD
+vehiclehealth_issue_tpms = Check TPMS
+vehiclehealth_issue_trans_fun = Transmission function limited
+vehiclehealth_issue_trans_oil_high = Transmission oil temperature is too high, please stop safely and cool down
+vehiclehealth_issue_transmission = Check transmission system
+vehiclehealth_issue_transmission_limited = Limited transmission
+vehiclehealth_issue_tyre_sys = Please check the tire pressure monitoring system
+vehiclehealth_issue_vehicle_network = Check vehicle network
+vehiclehealth_issue_voltage_battery = Check low voltage battery system
+vehiclehealth_issue_wash_gate = Solenoid valve cleaning, please wait
+vehiclehealth_maintain = Maintenance
+vehiclehealth_maintenance = Repair and maintenance
+vehiclehealth_maintenance_days = 0 days
+vehiclehealth_maintenance_km = km
+vehiclehealth_maintenance_mile = Service mileage
+vehiclehealth_maintenance_mileages = 0 km
+vehiclehealth_maintenance_miles = miles
+vehiclehealth_maintenance_set = Set
+vehiclehealth_maintenance_time = Service time
+vehiclehealth_maintenance_time_day = day
+vehiclehealth_maintenance_time_days = days
+vehiclehealth_mileages_setting_text = set as service mileage
+vehiclehealth_no_issue = Normal car condition
+vehiclehealth_no_record = No records
+vehiclehealth_oil__content_maintain = Oil/Fluid life
+vehiclehealth_oil_ask_reset = Please refer to the following instructions before reset?
+vehiclehealth_oil_btn_reset = Reset
+vehiclehealth_oil_change_reset = *After changing oil/fluid, please reset the life counting in time
+vehiclehealth_oil_detect = Fuel gauge
+vehiclehealth_oil_detect_loading = Measuring
+vehiclehealth_oil_detect_msg = "Please ensure below requestions are met:
+1.Parking on flat ground
+2.Shift to N
+3.Engine is running
+4.Parking brake ON"
+vehiclehealth_oil_detect_title = Fuel gauge
+vehiclehealth_oil_detection_below = Low engine oil level
+vehiclehealth_oil_detection_normal = Normal engine oil level
+vehiclehealth_oil_detection_over = High engine oil level
+vehiclehealth_oil_energy_name = Engine oil
+vehiclehealth_oil_energy_remain_life = Remaining Life Of Engine Oil
+vehiclehealth_oil_energy_reset = Reset engine oil life
+vehiclehealth_oil_gear_name = AT fluid
+vehiclehealth_oil_gear_remain_life = Remaining Life Of Transmission Oil
+vehiclehealth_oil_hev_mileage = HEV ODO %1$d km
+vehiclehealth_oil_hev_mileage_mile = HEV ODO %1$d miles
+vehiclehealth_oil_level = Oil Gauge
+vehiclehealth_oil_life = Oil life
+vehiclehealth_oil_life_msg = Please ensure that the oil is replaced before reset, otherwise, the calculation of oil life is not accurate.
+vehiclehealth_oil_life_reset_failed = Oil life reset failed
+vehiclehealth_oil_life_reset_success = Oil life reset successfully
+vehiclehealth_oil_maintain = Smart Maintenance
+vehiclehealth_oil_maintain_alert = Please maintain immediately
+vehiclehealth_oil_maintain_set = Oil/Fluid life settings
+vehiclehealth_oil_reset_condition = "1. Ensure oil/ fluids have been replaced recently;
+2. Do not reset for eliminating fluid maintenance reminding;
+3. Randomly reset, will cause inaccuracy of fluid life counting and influnce the maintenance."
+vehiclehealth_oil_reset_p = Please try again after ensuring the vehicle is in P gear
+vehiclehealth_oil_reset_success = Reset success
+vehiclehealth_oil_set = set
+vehiclehealth_oil_ten_percent = When lower than 10%, please maintain in time
+vehiclehealth_oil_total_mileage = ODO %1$d km
+vehiclehealth_oil_total_mileage_mile = ODO %1$d miles
+vehiclehealth_only_back = *仅允许撤销近3天记录
+vehiclehealth_open_wiper_not_allow = Turn off the wiper function before repairing it
+vehiclehealth_percent = %d%%
+vehiclehealth_pm = PM
+vehiclehealth_rear_wiper = Rear wiper check
+vehiclehealth_record = Oil/Fluid maintenance records
+vehiclehealth_refueling_preparation = Refueling preparation
+vehiclehealth_refueling_preparation_begin = Start
+vehiclehealth_refueling_preparation_complete = Completed
+vehiclehealth_refueling_preparation_in_progress = In Progress...
+vehiclehealth_repair = Overhaul
+vehiclehealth_restore = Reset
+vehiclehealth_restore_settings = Reset to default
+vehiclehealth_restore_settings_msg = Default settings?
+vehiclehealth_setting = Set
+vehiclehealth_tips = Notification
+vehiclehealth_trailer_mode = Electric Parking (EPB) Trailer Mode
+vehiclehealth_trailer_mode_known = I know (%ds)
+vehiclehealth_trailer_mode_tip_content = "1. Gear is in P
+2. Press the brake
+3. The vehicle is not charged"
+vehiclehealth_trailer_mode_tip_title = Entering Trailer mode requires the following three conditions:
+vehiclehealth_tyre_pressure = Tire pressure
+vehiclehealth_tyre_pressure_msg = Make sure current tire pressure matches standard
+vehiclehealth_tyre_pressure_reset_failed = Tire pressure monitoring system reset failed
+vehiclehealth_tyre_pressure_reset_success = Tire pressure monitoring system reset completed
+vehiclehealth_tyre_pressure_resetting = Tire pressure monitoring system restting
+vehiclehealth_user_manual = User Manual
+vehiclehealth_vehicle_information = Vehicle Information
+vehiclesettings_30_minutes_air_detection = Air detection per 30mins
+vehiclesettings_ac_auto_comfort_mode = Comfort
+vehiclesettings_ac_auto_eco_mode = Economic
+vehiclesettings_ac_auto_save_mode = Energy- saving
+vehiclesettings_ac_auto_save_tips = "Economic mode: In the Economic mode, the A/C mainly works in an energy-saving manner.
+ 
+Comfort mode: In the Comfort mode, the A/C gives priority to user comfort.
+ 
+Energy Saving mode：In the Energy Saving mode, the A/C operates in a highly energy-efficient mode."
+vehiclesettings_ac_auto_smart_and_save_tips = "Economic mode: In the Economic mode, the A/C mainly works in an energy-saving manner.
+ 
+Comfort mode: In the Comfort mode, the A/C gives priority to user comfort.
+ 
+Smart mode: In the Smart mode, the vehicle will learn the usage habits of the A/C system, and automatically adjust the setting of the A/C temperature and air volume to provide the most comfortable interior environment.
+ 
+Energy Saving mode: In the Energy Saving mode, the A/C operates in a highly energy-efficient mode."
+vehiclesettings_ac_auto_smart_mode = Smart
+vehiclesettings_ac_auto_smart_tips = "Economic mode: In the Economic mode, the A/C mainly works in an energy-saving manner.
+ 
+Comfort mode:In the Comfort mode, the A/C gives priority to user comfort.
+ 
+Smart mode: In the Smart mode, the vehicle will learn the usage habits of the A/C system, and automatically adjust the setting of the A/C temperature and air volume to provide the most comfortable interior environment."
+vehiclesettings_ac_auto_tips = "
+
+Economic mode: In the Economic mode, the A/C mainly works in an energy-saving manner.
+ 
+Comfort mode:In the Comfort mode, the A/C gives priority to user comfort."
+vehiclesettings_ac_heat_warm_fuel = Fuel heating
+vehiclesettings_ac_heat_warm_ptc = Electric heating
+vehiclesettings_across_galaxy_light = Across Galaxy
+vehiclesettings_air_conditioner_automatic_mode = Auto A/C mode
+vehiclesettings_air_conditioning_heating_mode = A/C heating mode
+vehiclesettings_alert_sound_dialog_confirm = Confirm
+vehiclesettings_alert_sound_dialog_ok = OK
+vehiclesettings_alert_sound_msg = "Vehicle prompts include power-on, steering, double flash, pedestrian warning, seat belt not fastened, radar, power-off and other scene prompts. 
+Standard Sound Source: \u0009Traditional, simple sound. 
+Technological sound source: \u0009Focusing on the brand image and combining the characteristics of the models and products, the sound is carefully created to achieve a harmonious unity of vision and hearing."
+vehiclesettings_alert_sound_source = Vehicle alert sound
+vehiclesettings_alert_sound_source_technology = Brand
+vehiclesettings_ambient_lamp_color = Ambient light color
+vehiclesettings_ambient_light_area = Ambient light area
+vehiclesettings_ambient_light_area_front = Front
+vehiclesettings_ambient_light_area_rear = Rear
+vehiclesettings_ambient_light_area_whole = Entire
+vehiclesettings_ambient_light_brightness = Ambient light brightness
+vehiclesettings_auto_parking_warning = Auto parking
+vehiclesettings_auto_reteaction_of_handle_10M = 10
+vehiclesettings_auto_reteaction_of_handle_2M = 2
+vehiclesettings_auto_reteaction_of_handle_5M = 5
+vehiclesettings_auto_reteaction_of_handle_off = OFF
+vehiclesettings_automatic_air_detection_of_switch_door = Auto Air Detection after openning and closing door
+vehiclesettings_automatic_air_detection_on_power_up = Start Up Auto Air Detecetion
+vehiclesettings_automatic_folding = Rear mirror fold
+vehiclesettings_automatic_internal_circulation_of_tunnel = AUTO Recirculated Mode in Tunnel
+vehiclesettings_automatic_purification = Automatic purification
+vehiclesettings_automatic_window_closing_on_rainy_days = Window auto close in rain
+vehiclesettings_automatic_wiper = Auto wiper
+vehiclesettings_back_home_delay_time_title = Headlight after exit
+vehiclesettings_beautiful_heart_light = Beautiful Heart
+vehiclesettings_bluetooth_call_automatically_reduces_wind_speed = Automatic fan speed reduction while calling
+vehiclesettings_brake_pedal_feel_adjustment = Brake pedal adjustment
+vehiclesettings_broadcast_volume = Broadcast volume
+vehiclesettings_bydItem_four_door = All doors
+vehiclesettings_bydItem_only_driver_side = Driver side only
+vehiclesettings_close = OFF
+vehiclesettings_colors_colorful = Colorful
+vehiclesettings_colors_sea_of_stars = Sea of Stars
+vehiclesettings_colors_tropical = Tropical
+vehiclesettings_comfort = Comfort
+vehiclesettings_comfortable_parking = Comfortable parking
+vehiclesettings_day_driving_lighting = Daytime Driving Lights
+vehiclesettings_day_driving_lighting_row = Daytime running lamps
+vehiclesettings_dialog_confirm = OK
+vehiclesettings_door_unclosed_warning = Caution: door unlocked
+vehiclesettings_driving_automatically_lock_down = Auto lock when driving
+vehiclesettings_dynamic_colors = Dynamic Colors
+vehiclesettings_dynamic_colors_mode_text = Dynamic mode
+vehiclesettings_dynamic_colors_mode_value = Sea of Stars
+vehiclesettings_dynamic_suspension = Dynamic Suspension
+vehiclesettings_electric_door_lock = Sliding door electric function
+vehiclesettings_electrode_surround_light = Electrode Surround
+vehiclesettings_engine_simulator_sound_source = Engine sound simulator
+vehiclesettings_engine_simulator_sound_source_comfort = Comfort
+vehiclesettings_engine_simulator_sound_source_normal = Standard
+vehiclesettings_engine_simulator_sound_source_sport = Dynamic
+vehiclesettings_ev_mileage = EV mileage
+vehiclesettings_fail_prompt_for_vehicle_start_or_withdrawal = Caution: vehicle power on or shutdown failed
+vehiclesettings_five_level = 5
+vehiclesettings_fixed_angle = Fixed
+vehiclesettings_handle_auto_retraction = Handle auto reset (Min)
+vehiclesettings_head_lamp_height_adjust = Headlamp Height Adjustment
+vehiclesettings_hello_blank_fragment = Hello vehiclesettings blank fragment
+vehiclesettings_hev_mileage = HEV mileage
+vehiclesettings_hud_angle = °
+vehiclesettings_hud_brightness_adjustment = Brightness Adjusting
+vehiclesettings_hud_caller_display = Caller ID
+vehiclesettings_hud_classic = Classic
+vehiclesettings_hud_desert = Desert
+vehiclesettings_hud_direction = Direction
+vehiclesettings_hud_driving_assistance = Safe Driving Assist
+vehiclesettings_hud_height_adjustment = Height Adjusting
+vehiclesettings_hud_height_rotation_adjust = Whirling Adjusting
+vehiclesettings_hud_mode_setting = Mode Setting
+vehiclesettings_hud_music_display = Music Display
+vehiclesettings_hud_navigation = Navigation
+vehiclesettings_hud_optional_display_content = Optional Display Content
+vehiclesettings_hud_snow_land = Snow
+vehiclesettings_hud_switch_name = HUD
+vehiclesettings_intelligent_broadcast_settings = Intelligent broadcast settings
+vehiclesettings_intelligent_power_off = Smart power-OFF
+vehiclesettings_intelligent_power_on = Smart power-ON
+vehiclesettings_key_low_power_warning = Caution: low key power detected
+vehiclesettings_lamp_express_lock_welcome_sb = Lock Welcome
+vehiclesettings_lamp_express_title = Light Signal
+vehiclesettings_lamp_express_unlock_item_sb = Unlock Welcome
+vehiclesettings_lamp_height_adjust = Adjust headlight height
+vehiclesettings_lamp_height_adjust_info = In factory default mode, illume height has the largest lighting distance at the gear 0; lighting distance can be shortened by left sliding the gear.
+vehiclesettings_lantern_language = Light Signal
+vehiclesettings_leave_home_delay_time_title = Headlight before enter
+vehiclesettings_left_with_p_warning = Caution: parking brake disengaged
+vehiclesettings_level = Level
+vehiclesettings_light_ambient_info = Lights &amp; Ambient
+vehiclesettings_lock_the_window_automatically = Close windows after locking
+vehiclesettings_lock_welcome = Lock Welcome
+vehiclesettings_long_press_the_micro_switch_to_open_and_close_the_lock_window = Long press switch to raise window
+vehiclesettings_long_press_the_micro_switch_to_unlock_the_window = Long press switch to lower window
+vehiclesettings_long_press_the_remote_control_key_to_lock_and_close_the_window = Long press lock key to close windows
+vehiclesettings_long_press_the_remote_control_key_to_unlock_the_window = Long press smart key to open windows
+vehiclesettings_low_fuel_warning = Caution: low fuel
+vehiclesettings_max_ev_mode_memory_dialog_message = After turning on this function, if the vehicle is currently in MAX EV mode, the vehicle will continue to drive in MAX EV mode next time it is started.
+vehiclesettings_memory_angle = Memory
+vehiclesettings_memory_max_ev_mode = MAX EV memory
+vehiclesettings_memory_mode_cancel = Cancel
+vehiclesettings_memory_mode_open = Open
+vehiclesettings_memory_save_state = SAVE memory
+vehiclesettings_memory_sport_mode = SPORT memory
+vehiclesettings_mileage_1 = mileage 1
+vehiclesettings_mileage_1_reset = mileage 1:
+vehiclesettings_mileage_2 = mileage 2
+vehiclesettings_mileage_2_reset = mileage 2:
+vehiclesettings_mileage_diasplay_mode = Mileage display mode
+vehiclesettings_mileage_information = Always displayed mileage
+vehiclesettings_mileage_reset = Range reset
+vehiclesettings_mileage_unit_KM = km
+vehiclesettings_mileage_unit_MILES = miles
+vehiclesettings_music_Rhythm_mode_text = Rhythm mode
+vehiclesettings_music_Rhythm_mode_value = Sea of Stars
+vehiclesettings_music_mode = Music rhythm
+vehiclesettings_music_rhythm_colorful = Colorful
+vehiclesettings_music_rhythm_distinctive = Distinctive
+vehiclesettings_music_rhythm_sea_of_stars = Sea of Stars
+vehiclesettings_music_rhythm_tropical = Tropical
+vehiclesettings_navi_volume_lowers_media_volume = Navigation volume lowers media volume
+vehiclesettings_nfc_key = NFC Digital Key
+vehiclesettings_nfc_uwb_key = NFC&amp;UWB Digital Key
+vehiclesettings_nfc_view = View
+vehiclesettings_night_light_warning = Caution: turn on night light
+vehiclesettings_no_key_warning = Caution: key not detected
+vehiclesettings_novice_mode_warning = beginner mode/ Green hand mode
+vehiclesettings_open_height_back_door_unit = %1$d%%
+vehiclesettings_opening_height_of_back_door = Trunk door open height
+vehiclesettings_opening_height_of_back_door_ratio = 50%
+vehiclesettings_parking_automatic_inner_circulation = Auto internal recirculated mode when parking
+vehiclesettings_parking_automatic_inner_circulation_message = In order to avoid car exhaust entering the cabin, when driving slowly or stopping, the air circulation mode of the air-condition will automatically switch into internal circulation mode, to keep away from the outside air.
+vehiclesettings_parking_automatic_inner_circulation_tip = Tips
+vehiclesettings_parking_brake_warning = Caution: parking brake engaged
+vehiclesettings_pretightened_seat_belt = Pre-crash seat belt
+vehiclesettings_previewing = Previewing
+vehiclesettings_rear_ac_panel_auto_lock_time = Rear A/C panel auto-lock
+vehiclesettings_rear_ac_panel_auto_lock_time_unit = (Unit: second)
+vehiclesettings_rear_belt_alarm_new_still_txt = This function can only be operated when the vehicle is parked. It will be enabled by default at the next power-on.
+vehiclesettings_rear_belt_alarm_new_tips = The rear seat belt warning sound switch can only be operated when the vehicle is parked
+vehiclesettings_rear_panel_auto_lock_15_min = 15
+vehiclesettings_rear_panel_auto_lock_5_min = 5
+vehiclesettings_rear_panel_auto_lock_8_min = 8
+vehiclesettings_rear_seat_belt_alarm = Rear seat belt alarm
+vehiclesettings_rear_seat_belt_alarm_new = Rear Seat Belt Alert Sound
+vehiclesettings_rear_seat_belt_alarm_new_msg = This function can only be operated when the vehicle is parked. According to legal requirements, this function will be automaticallv enabled 30 minutes after the vehicle is turned off
+vehiclesettings_reminder_setting = Set
+vehiclesettings_reminder_speed_unit = mph
+vehiclesettings_reminder_voice_play_volume = 50%
+vehiclesettings_remote_driving_suspended_use_warning = Caution: remote driving suspended
+vehiclesettings_remote_open_ac_10_min = 10
+vehiclesettings_remote_open_ac_15_min = 15
+vehiclesettings_remote_open_ac_20_min = 20
+vehiclesettings_remote_open_ac_25_min = 25
+vehiclesettings_remote_open_ac_30_min = 30
+vehiclesettings_remote_unlock = Remote unlock
+vehiclesettings_remotely_turn_on_air_conditioner_running_time = Remote A/C schedule mode（Unit: min）
+vehiclesettings_reverse_flip = Flip while reversing
+vehiclesettings_save_function_memory_dialog_message = After turning on this function, if the current forced power protection is turned on, the next time you start the vehicle, it will continue to keep the forced power protection on.
+vehiclesettings_seat_belt_warning = Caution: Seatbelt unfastened
+vehiclesettings_seat_welcome = Seat welcoming
+vehiclesettings_smart_broadcast = Intelligent alert
+vehiclesettings_smart_broadcast_dialog_confirm = OK（%1$ds）
+vehiclesettings_smart_broadcast_dialog_msg = Intelligent broadcast is limited in auto show mode
+vehiclesettings_smart_broadcast_dialog_title = Notification
+vehiclesettings_smart_logo_light = Intelligent LOGO
+vehiclesettings_smart_power_up = Auto Power On
+vehiclesettings_smart_voice = Intelligent audio
+vehiclesettings_smart_welcome_guest = Smart Welcome Guest
+vehiclesettings_sport = Sport
+vehiclesettings_sport_mode_memory_dialog_message = After turning on this function, if the vehicle is currently in SPORT mode, the vehicle will continue to drive in SPORT mode next time it is started.
+vehiclesettings_standard = Standard
+vehiclesettings_steering_assist = Steering assist
+vehiclesettings_steering_wheel_welcome = Steering wheel greeting
+vehiclesettings_storage_battery_low_warning = Caution: low battery
+vehiclesettings_sun_roof_and_sun_shade = Sunroof and Sunshade
+vehiclesettings_sun_roof_close = Close
+vehiclesettings_sun_roof_close_sunroof = Please close the sunroof first
+vehiclesettings_sun_roof_comfortable = Comf
+vehiclesettings_sun_roof_init_sunroof = Please initialize sunroof
+vehiclesettings_sun_roof_init_sunshade = Please initialize sunshade
+vehiclesettings_sun_roof_open = Open
+vehiclesettings_sun_roof_seek_bar_progress_0 = 0
+vehiclesettings_sun_roof_seek_bar_progress_100 = 100%
+vehiclesettings_sun_roof_stop = Stop
+vehiclesettings_sun_roof_text = Sunroof
+vehiclesettings_sun_roof_ventilate = Vent
+vehiclesettings_sun_shade_text = Sunshade
+vehiclesettings_tablayout_title_air_conditioning = A/C
+vehiclesettings_tablayout_title_door_window_lock = Doors, Windows and Lock
+vehiclesettings_tablayout_title_driving_adjustment = Driving comfortness adjustment
+vehiclesettings_tablayout_title_hud = HUD
+vehiclesettings_tablayout_title_instrument = Instrument
+vehiclesettings_tablayout_title_light = Light Ambient
+vehiclesettings_tablayout_title_memory = Intelligent Memory
+vehiclesettings_tablayout_title_mirror = Ex-Mirror
+vehiclesettings_tablayout_title_reminder = Intelligent notification
+vehiclesettings_tablayout_title_welcome = Greeting Ambient
+vehiclesettings_time_10 = 10
+vehiclesettings_time_20 = 20
+vehiclesettings_time_30 = 30
+vehiclesettings_time_40 = 40
+vehiclesettings_time_50 = 50
+vehiclesettings_time_60 = 60
+vehiclesettings_time_second = s
+vehiclesettings_total_mileage = Total distance
+vehiclesettings_unlock_welcome = Unlock Welcome
+vehiclesettings_vehicle_velocity = 120
+vehiclesettings_vehicle_velocity_km_h = km/h
+vehiclesettings_vehicle_velocity_of_reminding = Velocity remind
+vehiclesettings_velocity_reminder_text = Set velocity of reminding
+vehiclesettings_zero_level = 0

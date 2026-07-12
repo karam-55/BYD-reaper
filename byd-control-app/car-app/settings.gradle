@@ -1,0 +1,3 @@
+# BYD Car Control App - settings.gradle
+include ':app'
+rootProject.name = "BYDControl"

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(cd)",
+      "Exec(dir)",
+      "Exec(mkdir)",
+      "Exec(Invoke-WebRequest)",
+      "Exec(Expand-Archive)",
+      "Exec(python)"
+    ]
+  }
+}

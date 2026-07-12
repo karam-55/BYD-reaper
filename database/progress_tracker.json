@@ -1,0 +1,361 @@
+{
+  "byd_expert_progress": {
+    "user_info": {
+      "name": "",
+      "start_date": "2026-07-02",
+      "current_level": "To be determined",
+      "target_level": "World-Class Expert",
+      "target_date": "2029-07-02"
+    },
+    "assessments": {
+      "initial": {
+        "date": "",
+        "score": 0,
+      "percentage": 0,
+        "level": "",
+        "notes": ""
+      },
+      "monthly": [],
+      "quarterly": [],
+      "annual": []
+    },
+    "skill_points": {
+      "general_knowledge": {
+        "current": 0,
+        "target": 100,
+        "breakdown": {
+          "byd_company_knowledge": 0,
+          "byd_models": 0,
+          "ev_technology": 0
+        }
+      },
+      "technical_knowledge": {
+        "current": 0,
+        "target": 100,
+        "breakdown": {
+          "components": 0,
+          "dilink_system": 0,
+          "blade_battery": 0
+        }
+      },
+      "practical_skills": {
+        "current": 0,
+        "target": 100,
+        "breakdown": {
+          "diagnostic_tools": 0,
+          "basic_maintenance": 0,
+          "basic_diagnostics": 0
+        }
+      },
+      "advanced_skills": {
+        "current": 0,
+        "target": 100,
+        "breakdown": {
+          "adb_android": 0,
+          "can_bus": 0,
+          "programming": 0
+        }
+      },
+      "security_knowledge": {
+        "current": 0,
+        "target": 100,
+        "breakdown": {
+          "vehicle_security": 0,
+          "reverse_engineering": 0,
+          "security_research": 0
+        }
+      },
+      "practical_experience": {
+        "current": 0,
+        "target": 100,
+        "breakdown": {
+          "byd_vehicle_work": 0,
+          "projects_completed": 0,
+          "certifications": 0
+        }
+      }
+    },
+    "projects": {
+      "level_1": {
+        "status": "pending",
+        "projects": [
+          {
+            "name": "Diagnose BYD vehicle using OBD2",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "Battery data analysis",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "Error code interpretation",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "Basic maintenance procedure",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          }
+        ]
+      },
+      "level_2": {
+        "status": "pending",
+        "projects": [
+          {
+            "name": "Enable ADB in BYD vehicle",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "CAN bus analysis",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "Diagnostic script development",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "Complex problem repair",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          }
+        ]
+      },
+      "level_3": {
+        "status": "pending",
+        "projects": [
+          {
+            "name": "DiLink reverse engineering",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "Advanced diagnostic tool",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "Security vulnerability discovery",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "System modification",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          }
+        ]
+      },
+      "level_4": {
+        "status": "pending",
+        "projects": [
+          {
+            "name": "Research paper publication",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "Commercial tool development",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "Critical CVE discovery",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "Comprehensive diagnostic platform",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          }
+        ]
+      },
+      "level_5": {
+        "status": "pending",
+        "projects": [
+          {
+            "name": "Global security initiative",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "Industry standard development",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "BYD collaboration project",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          },
+          {
+            "name": "Reference book authoring",
+            "status": "pending",
+            "completion_date": "",
+            "notes": ""
+          }
+        ]
+      }
+    },
+    "certifications": {
+      "level_1": {
+        "status": "pending",
+        "requirements": [
+          "Complete all Level 1 projects",
+          "Pass practical exam",
+          "Achieve 25+ skill points"
+        ],
+        "date_earned": ""
+      },
+      "level_2": {
+        "status": "pending",
+        "requirements": [
+          "Complete all Level 2 projects",
+          "Pass advanced exam",
+          "Achieve 50+ skill points"
+        ],
+        "date_earned": ""
+      },
+      "level_3": {
+        "status": "pending",
+        "requirements": [
+          "Complete all Level 3 projects",
+          "Publish research or tool",
+          "Achieve 75+ skill points"
+        ],
+        "date_earned": ""
+      },
+      "level_4": {
+        "status": "pending",
+        "requirements": [
+          "Complete all Level 4 projects",
+          "Publish research paper",
+          "Achieve 90+ skill points"
+        ],
+        "date_earned": ""
+      },
+      "level_5": {
+        "status": "pending",
+        "requirements": [
+          "Complete all Level 5 projects",
+          "Global recognition",
+          "Achieve 95+ skill points"
+        ],
+        "date_earned": ""
+      }
+    },
+    "achievements": {
+      "technical": [],
+      "professional": [],
+      "global": []
+    },
+    "learning_resources": {
+      "completed": [],
+      "in_progress": [],
+      "planned": []
+    },
+    "milestones": {
+      "1_month": {
+        "date": "2026-08-02",
+        "goals": [
+          "Complete initial assessment",
+          "Start Level 1 basics",
+          "Set up development environment",
+          "Complete first project"
+        ],
+        "status": "pending"
+      },
+      "3_months": {
+        "date": "2026-10-02",
+        "goals": [
+          "Complete Level 1",
+          "Start Level 2",
+          "Achieve 25+ skill points",
+          "Complete 4 projects"
+        ],
+        "status": "pending"
+      },
+      "6_months": {
+        "date": "2027-01-02",
+        "goals": [
+          "Complete Level 2 basics",
+          "Master ADB usage",
+          "Start CAN bus learning",
+          "Achieve 40+ skill points"
+        ],
+        "status": "pending"
+      },
+      "1_year": {
+        "date": "2027-07-02",
+        "goals": [
+          "Complete Level 2",
+          "Start Level 3",
+          "Achieve 50+ skill points",
+          "Earn Level 2 certification"
+        ],
+        "status": "pending"
+      },
+      "18_months": {
+        "date": "2028-01-02",
+        "goals": [
+          "Complete Level 3 basics",
+          "Start security research",
+          "Achieve 65+ skill points",
+          "Publish first research"
+        ],
+        "status": "pending"
+      },
+      "2_years": {
+        "date": "2028-07-02",
+        "goals": [
+          "Complete Level 3",
+          "Start Level 4",
+          "Achieve 75+ skill points",
+          "Earn Level 3 certification"
+        ],
+        "status": "pending"
+      },
+      "3_years": {
+        "date": "2029-07-02",
+        "goals": [
+          "Complete Level 4",
+          "Start Level 5",
+          "Achieve 90+ skill points",
+          "Earn Level 4 certification"
+        ],
+        "status": "pending"
+      }
+    },
+    "notes": {
+      "general": [],
+      "challenges": [],
+      "successes": [],
+      "ideas": []
+    }
+  }
+}

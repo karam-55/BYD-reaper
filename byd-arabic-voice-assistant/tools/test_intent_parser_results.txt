@@ -1,0 +1,27 @@
+OK: شغل المكيف -> AC_ON 
+OK: أطفئ التكييف -> AC_OFF 
+OK: خلي الحرارة 22 -> AC_TEMP 22
+OK: درجة الحرارة 25 -> AC_TEMP 25
+OK: افتح الأبواب -> DOORS_UNLOCK 
+OK: اقفل الأبواب -> DOORS_LOCK 
+OK: افتح الشبابيك -> WINDOWS_OPEN 
+OK: اقفل الشبابيك -> WINDOWS_CLOSE 
+OK: شغل الأنوار -> LIGHTS_ON 
+OK: طفي المصابيح -> LIGHTS_OFF 
+OK: افتح فتحة السقف -> SUNROOF_OPEN 
+OK: حالة السيارة -> GET_STATUS 
+OK: شغلي المكيّف -> AC_ON 
+OK: طفي المكيّف -> AC_OFF 
+OK: نزل الشبابيك -> WINDOWS_OPEN 
+OK: طلع الشبابيك -> WINDOWS_CLOSE 
+OK: سكري الأبواب -> DOORS_LOCK 
+OK: افتحي الأبواب -> DOORS_UNLOCK 
+OK: خلي الهوا بارد -> AC_ON 
+OK: برد شوي -> AC_ON 
+OK: شغل الأنوار -> LIGHTS_ON 
+OK: مكيف on -> AC_ON 
+OK: مكيف off -> AC_OFF 
+OK: المروحة ٣ -> AC_FAN 3
+OK: speed fan 5 -> AC_FAN 5
+
+Passed: 25/25
