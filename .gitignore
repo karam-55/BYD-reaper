@@ -55,6 +55,8 @@ api_keys.txt
 tmp/
 temp/
 *.tmp
+tmp_*/
+openwakeword.aar
 
 # Large / generated / sensitive files
 *.zip
@@ -84,3 +86,6 @@ byd-arabic-voice-assistant/car-app/local.properties
 **/models/**/*.json
 **/models/**/*.pv
 **/models/**/*.ppn
+
+# Exception: keep the trained openWakeWord model (small, custom wake word)
+!**/models/openwakeword/wake_word.onnx

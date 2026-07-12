@@ -2,75 +2,71 @@ package com.byd.arabicvoiceassistant
 
 import android.content.Context
 import android.util.Log
-import ai.picovoice.porcupine.Porcupine
-import ai.picovoice.porcupine.PorcupineException
-import ai.picovoice.porcupine.PorcupineManager
-import java.io.File
+import com.rementia.openwakeword.lib.WakeWordEngine
+import com.rementia.openwakeword.lib.model.DetectionMode
+import com.rementia.openwakeword.lib.model.WakeWordModel
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.flow.collect
+import kotlinx.coroutines.launch
 
 /**
- * Wake word detector using Porcupine.
+ * Wake word detector using openWakeWord + ONNX Runtime.
  *
- * Configuration:
- *  - Place a custom keyword file at <externalFilesDir>/porcupine/wake_word.ppn
- *  - Set PORCUPINE_ACCESS_KEY in gradle.properties (or local.properties)
- *
- * If no access key is configured, the detector falls back to manual activation
- * (wake word is disabled and the service can still be triggered via UI).
+ * The model is bundled in assets/openwakeword/wake_word.onnx.
+ * No API key or company email is required.
  */
 class WakeWordDetector(
     private val context: Context,
     private val onWakeWord: () -> Unit
 ) {
 
-    private var porcupineManager: PorcupineManager? = null
-    private var isInitialized = false
+    private var engine: WakeWordEngine? = null
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
     fun startListening() {
-        if (!isInitialized) {
-            init()
+        if (engine != null) {
+            Log.d(TAG, "Wake word engine already running")
+            return
         }
         try {
-            porcupineManager?.start()
-        } catch (e: PorcupineException) {
-            Log.e(TAG, "Failed to start Porcupine: ${e.message}")
+            val models = listOf(
+                WakeWordModel(
+                    name = "wake_word",
+                    modelPath = "openwakeword/wake_word.onnx",
+                    threshold = 0.5f
+                )
+            )
+            engine = WakeWordEngine(
+                context = context,
+                models = models,
+                detectionMode = DetectionMode.SINGLE_BEST
+            )
+            engine?.start()
+            scope.launch {
+                engine?.detections?.collect { detection ->
+                    Log.d(TAG, "Detection: ${detection.model.name} score=${detection.score}")
+                    if (detection.score >= detection.model.threshold) {
+                        onWakeWord()
+                    }
+                }
+            }
+            Log.i(TAG, "openWakeWord engine started")
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to start openWakeWord: ${e.message}", e)
         }
     }
 
     fun stopListening() {
         try {
-            porcupineManager?.stop()
-        } catch (e: PorcupineException) {
-            Log.e(TAG, "Failed to stop Porcupine: ${e.message}")
+            engine?.stop()
+        } catch (e: Exception) {
+            Log.e(TAG, "Error stopping engine: ${e.message}")
         }
-    }
-
-    private fun init() {
-        isInitialized = true
-        val accessKey = try {
-            BuildConfig.PORCUPINE_ACCESS_KEY
-        } catch (e: Throwable) {
-            null
-        }
-        if (accessKey.isNullOrBlank() || accessKey == "YOUR_ACCESS_KEY_HERE") {
-            Log.w(TAG, "Porcupine access key not configured. Wake word disabled; use manual trigger.")
-            return
-        }
-
-        val customKeyword = File(context.getExternalFilesDir(null), "porcupine/wake_word.ppn")
-        val builder = PorcupineManager.Builder().setAccessKey(accessKey)
-        if (customKeyword.exists()) {
-            builder.setKeywordPath(customKeyword.absolutePath)
-        } else {
-            builder.setKeyword(Porcupine.BuiltInKeyword.PORCUPINE)
-        }
-
-        try {
-            porcupineManager = builder.build(context) { _ ->
-                onWakeWord()
-            }
-        } catch (e: PorcupineException) {
-            Log.e(TAG, "Porcupine init failed: ${e.message}")
-        }
+        engine = null
+        scope.cancel()
     }
 
     companion object {

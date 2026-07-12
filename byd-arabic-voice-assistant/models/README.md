@@ -32,26 +32,27 @@ models/vosk-ar/ivector/
 ...
 ```
 
-### 2. Porcupine Wake Word
-Create a custom wake word model from:
+### 2. openWakeWord Wake Word (default)
+The app already bundles a custom openWakeWord model in `car-app/app/src/main/assets/openwakeword/`:
+- `wake_word.onnx` — custom wake word model
+- `melspectrogram.onnx` — audio preprocessing model
+- `embedding_model.onnx` — speech embedding model
+
+No API key is required. To train a new wake word, use:
+https://openwakeword.com/train
+
+Place the new model under:
+```
+models/openwakeword/wake_word.onnx
+```
+
+Then copy it to `car-app/app/src/main/assets/openwakeword/` and rebuild.
+
+### 3. Porcupine Wake Word (optional)
+If you prefer Porcupine, create a custom wake word model from:
 https://console.picovoice.ai/
 
-Wake word suggestion for Phase 1:
-- "Hey BYD" (English, easiest to train)
-
-For Phase 2, train Arabic wake word using openWakeWord or Picovine if Arabic becomes supported.
-
-Place it under:
-```
-models/porcupine/
-```
-
-Example:
-```
-models/porcupine/wake_word.ppn
-```
-
-Then configure the access key in `car-app/gradle.properties`:
+Configure the access key in `car-app/gradle.properties`:
 ```properties
 porcupineAccessKey=YOUR_ACCESS_KEY_HERE
 ```
@@ -74,10 +75,9 @@ models/piper-ar/ar-speak.onnx.json
 ```
 
 ## Deployment
-Copy the model folders to the Android device (run from the `models/` parent folder):
+Copy the Vosk model to the Android device (run from the `models/` parent folder):
 ```
 adb push models/vosk-ar /sdcard/Android/data/com.byd.arabicvoiceassistant/files/model/
-adb push models/porcupine/wake_word.ppn /sdcard/Android/data/com.byd.arabicvoiceassistant/files/porcupine/
 ```
 
-Or bundle inside `assets/` and extract on first run (will increase APK size).
+The openWakeWord models are already bundled in `assets/`, so they do not need to be pushed separately.

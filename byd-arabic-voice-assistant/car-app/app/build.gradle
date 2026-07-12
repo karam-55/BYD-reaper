@@ -46,8 +46,12 @@ dependencies {
     // Vosk offline ASR
     implementation 'com.alphacephei:vosk-android:0.3.47'
 
-    // Porcupine wake word (offline)
+    // Porcupine wake word (offline, optional)
     implementation 'ai.picovoice:porcupine-android:3.0.1'
+
+    // openWakeWord (ONNX-based wake word, no API key needed)
+    implementation 'xyz.rementia:openwakeword:0.1.5'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3'
 
     // JSON
     implementation 'org.json:json:20231013'

@@ -16,7 +16,7 @@
 ## المكونات التقنية
 | المكون | التقنية |
 |--------|---------|
-| Wake Word | Porcupine |
+| Wake Word | openWakeWord (ONNX, no API key) / Porcupine (optional) |
 | ASR | Vosk Arabic (MGB2 / Linto) |
 | NLU | Keyword + Pattern Matching (Fusha + Shami) |
 | TTS | Android TTS fallback + Piper TTS Arabic |
@@ -53,18 +53,19 @@ byd-arabic-voice-assistant/
 
 ### 1. تحميل النماذج
 انظر `models/README.md` لتحميل:
-- Vosk Arabic ASR model
-- Porcupine wake word model
+- Vosk Arabic ASR model (ضعيفة تحميل ونقل إلى الجهاز)
 - Piper Arabic TTS voice (اختياري)
 
-ثم انقلها إلى الجهاز (من داخل مجلد `models/`):
+Wake Word model (`wake_word.onnx`) وملفات `melspectrogram.onnx` + `embedding_model.onnx` موجودة مدمجة في التطبيق.
+
+ثم انقل نموذج Vosk إلى الجهاز (من داخل مجلد `models/`):
 ```bash
 adb push models/vosk-ar /sdcard/Android/data/com.byd.arabicvoiceassistant/files/model/
-adb push models/porcupine/wake_word.ppn /sdcard/Android/data/com.byd.arabicvoiceassistant/files/porcupine/
 ```
 
-### 2. إعداد مفتاح Porcupine (اختياري)
-إذا كنت تريد تفعيل Wake Word:
+### 2. Wake Word (اختياري)
+التطبيق يستخدم افتراضيًا **openWakeWord** مع نموذج مخصص مدرج في `assets/openwakeword/` (لا يحتاج Access Key).
+إذا أردت استخدام Porcupine بدلاً منه:
 1. أنشئ حسابًا في [Picovoice Console](https://console.picovoice.ai/) واحصل على Access Key.
 2. ضع المفتاح في `car-app/gradle.properties`:
 ```properties
