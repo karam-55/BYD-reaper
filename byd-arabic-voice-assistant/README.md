@@ -57,10 +57,10 @@ byd-arabic-voice-assistant/
 - Porcupine wake word model
 - Piper Arabic TTS voice (اختياري)
 
-ثم انقلها إلى الجهاز:
+ثم انقلها إلى الجهاز (من داخل مجلد `models/`):
 ```bash
-adb push model/vosk-ar /sdcard/Android/data/com.byd.arabicvoiceassistant/files/model/
-adb push porcupine/wake_word.ppn /sdcard/Android/data/com.byd.arabicvoiceassistant/files/porcupine/
+adb push models/vosk-ar /sdcard/Android/data/com.byd.arabicvoiceassistant/files/model/
+adb push models/porcupine/wake_word.ppn /sdcard/Android/data/com.byd.arabicvoiceassistant/files/porcupine/
 ```
 
 ### 2. إعداد مفتاح Porcupine (اختياري)

@@ -21,14 +21,14 @@ Note: Vosk does NOT currently provide a small Arabic model. The smallest Arabic 
 
 Place the extracted folder under:
 ```
-model/vosk-ar/
+models/vosk-ar/
 ```
 
 The final path should look like:
 ```
-model/vosk-ar/am/final.mdl
-model/vosk-ar/graph/Gr.fst
-model/vosk-ar/ivector/
+models/vosk-ar/am/final.mdl
+models/vosk-ar/graph/Gr.fst
+models/vosk-ar/ivector/
 ...
 ```
 
@@ -43,12 +43,12 @@ For Phase 2, train Arabic wake word using openWakeWord or Picovine if Arabic bec
 
 Place it under:
 ```
-porcupine/
+models/porcupine/
 ```
 
 Example:
 ```
-porcupine/wake_word.ppn
+models/porcupine/wake_word.ppn
 ```
 
 Then configure the access key in `car-app/gradle.properties`:
@@ -64,20 +64,20 @@ https://huggingface.co/rhasspy/piper-voices/tree/main/ar
 
 Place it under:
 ```
-model/piper-ar/
+models/piper-ar/
 ```
 
 Example:
 ```
-model/piper-ar/ar-speak.onnx
-model/piper-ar/ar-speak.onnx.json
+models/piper-ar/ar-speak.onnx
+models/piper-ar/ar-speak.onnx.json
 ```
 
 ## Deployment
-Copy the model folders to the Android device:
+Copy the model folders to the Android device (run from the `models/` parent folder):
 ```
-adb push model/vosk-ar /sdcard/Android/data/com.byd.arabicvoiceassistant/files/model/
-adb push porcupine/wake_word.ppn /sdcard/Android/data/com.byd.arabicvoiceassistant/files/porcupine/
+adb push models/vosk-ar /sdcard/Android/data/com.byd.arabicvoiceassistant/files/model/
+adb push models/porcupine/wake_word.ppn /sdcard/Android/data/com.byd.arabicvoiceassistant/files/porcupine/
 ```
 
 Or bundle inside `assets/` and extract on first run (will increase APK size).

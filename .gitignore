@@ -75,12 +75,12 @@ byd-arabic-voice-assistant/car-app/.gradle/
 byd-arabic-voice-assistant/car-app/gradle/
 byd-arabic-voice-assistant/car-app/local.properties
 
-# ML models (keep README.md only)
-models/**/*.zip
-models/**/*.onnx
-models/**/*.json
-models/**/*.pv
-models/**/*.ppn
-models/**/am/
-models/**/graph/
-models/**/ivector/
+# ML models (keep models/README.md only)
+**/models/vosk-ar/
+**/models/porcupine/
+**/models/piper-ar/
+**/models/**/*.zip
+**/models/**/*.onnx
+**/models/**/*.json
+**/models/**/*.pv
+**/models/**/*.ppn
